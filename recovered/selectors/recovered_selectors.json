@@ -1,0 +1,947 @@
+{
+  "0x40F3DAaE59BfE03f9Fb019Bb089Bb0C381DE27Cf": {
+    "label": "POOL (target)",
+    "funcs": {
+      "032e6d01": {
+        "name": null,
+        "args": "uint256,uint256,uint256,uint256",
+        "mut": "nonpayable"
+      },
+      "0676c1b7": {
+        "name": null,
+        "args": "",
+        "mut": "view"
+      },
+      "06fdde03": {
+        "name": null,
+        "args": "",
+        "mut": "view"
+      },
+      "095ea7b3": {
+        "name": null,
+        "args": "address,uint256",
+        "mut": "nonpayable"
+      },
+      "0a0a4189": {
+        "name": null,
+        "args": "uint256",
+        "mut": "nonpayable"
+      },
+      "0ada9e86": {
+        "name": null,
+        "args": "uint256,uint256,bool,uint256,uint256,uint256,uint256",
+        "mut": "nonpayable"
+      },
+      "0b76aebe": {
+        "name": null,
+        "args": "",
+        "mut": "view"
+      },
+      "17832567": {
+        "name": null,
+        "args": "",
+        "mut": "view"
+      },
+      "18160ddd": {
+        "name": null,
+        "args": "",
+        "mut": "view"
+      },
+      "181f444e": {
+        "name": null,
+        "args": "uint256[],uint256,address,(uint256,uint256)[]",
+        "mut": "nonpayable"
+      },
+      "1b76262a": {
+        "name": null,
+        "args": "address,bool",
+        "mut": "nonpayable"
+      },
+      "1f3af16b": {
+        "name": null,
+        "args": "uint256",
+        "mut": "view"
+      },
+      "20786fd0": {
+        "name": null,
+        "args": "",
+        "mut": "view"
+      },
+      "21693af5": {
+        "name": null,
+        "args": "",
+        "mut": "view"
+      },
+      "23b872dd": {
+        "name": null,
+        "args": "address,address,uint256",
+        "mut": "nonpayable"
+      },
+      "25454dc7": {
+        "name": null,
+        "args": "address,address,uint256",
+        "mut": "nonpayable"
+      },
+      "2ecc062d": {
+        "name": null,
+        "args": "uint256",
+        "mut": "view"
+      },
+      "313ce567": {
+        "name": null,
+        "args": "",
+        "mut": "view"
+      },
+      "31611e3d": {
+        "name": null,
+        "args": "",
+        "mut": "view"
+      },
+      "327d4ca5": {
+        "name": null,
+        "args": "address,uint256,uint256,address,(uint256,uint256)[],address",
+        "mut": "nonpayable"
+      },
+      "334c1439": {
+        "name": null,
+        "args": "address,address,address",
+        "mut": "nonpayable"
+      },
+      "37fb7e21": {
+        "name": null,
+        "args": "",
+        "mut": "view"
+      },
+      "4219dc40": {
+        "name": null,
+        "args": "",
+        "mut": "view"
+      },
+      "427f91a6": {
+        "name": null,
+        "args": "address",
+        "mut": "view"
+      },
+      "4c2596be": {
+        "name": null,
+        "args": "",
+        "mut": "view"
+      },
+      "61d027b3": {
+        "name": null,
+        "args": "",
+        "mut": "view"
+      },
+      "6700022e": {
+        "name": null,
+        "args": "uint256,address,uint8,uint256,uint256,uint256,uint256,address,uint8,uint256,uint256,uint256,uint256,uint256,uint256,bool,uint256,uint256,uint256,uint256,bool",
+        "mut": "nonpayable"
+      },
+      "6abcbd36": {
+        "name": null,
+        "args": "",
+        "mut": "nonpayable"
+      },
+      "6db79437": {
+        "name": null,
+        "args": "uint256,uint256",
+        "mut": "nonpayable"
+      },
+      "70a08231": {
+        "name": null,
+        "args": "address",
+        "mut": "view"
+      },
+      "715018a6": {
+        "name": null,
+        "args": "",
+        "mut": "nonpayable"
+      },
+      "73626108": {
+        "name": null,
+        "args": "",
+        "mut": "nonpayable"
+      },
+      "7a0bcd2b": {
+        "name": null,
+        "args": "uint256,uint256[],address",
+        "mut": "nonpayable"
+      },
+      "7a2f2eef": {
+        "name": null,
+        "args": "",
+        "mut": "view"
+      },
+      "8b48b4de": {
+        "name": null,
+        "args": "address",
+        "mut": "nonpayable"
+      },
+      "8da5cb5b": {
+        "name": null,
+        "args": "",
+        "mut": "view"
+      },
+      "8dc4e472": {
+        "name": null,
+        "args": "",
+        "mut": "view"
+      },
+      "94e3b8e3": {
+        "name": null,
+        "args": "address",
+        "mut": "view"
+      },
+      "9520657f": {
+        "name": null,
+        "args": "bool",
+        "mut": "nonpayable"
+      },
+      "95d89b41": {
+        "name": null,
+        "args": "",
+        "mut": "view"
+      },
+      "9c7d90e1": {
+        "name": null,
+        "args": "",
+        "mut": "view"
+      },
+      "9f68d249": {
+        "name": null,
+        "args": "",
+        "mut": "view"
+      },
+      "a5bde596": {
+        "name": null,
+        "args": "uint256,address,uint8,uint256,uint256,uint256,uint256,address,uint8,uint256,uint256,uint256,uint256,uint256,uint256,bool,uint256,uint256,uint256,uint256,bool",
+        "mut": "nonpayable"
+      },
+      "a742ff2c": {
+        "name": null,
+        "args": "address",
+        "mut": "nonpayable"
+      },
+      "a8619732": {
+        "name": null,
+        "args": "address,bool,uint256",
+        "mut": "nonpayable"
+      },
+      "a89d490c": {
+        "name": null,
+        "args": "",
+        "mut": "view"
+      },
+      "a9059cbb": {
+        "name": null,
+        "args": "address,uint256",
+        "mut": "nonpayable"
+      },
+      "b387cb65": {
+        "name": null,
+        "args": "address,bool",
+        "mut": "nonpayable"
+      },
+      "c1ea24f3": {
+        "name": null,
+        "args": "address,address,uint256,uint256,address,(uint256,uint256)[],uint256,address,bool",
+        "mut": "nonpayable"
+      },
+      "c581dedd": {
+        "name": null,
+        "args": "",
+        "mut": "view"
+      },
+      "c692a51a": {
+        "name": null,
+        "args": "address",
+        "mut": "nonpayable"
+      },
+      "cba0ae93": {
+        "name": null,
+        "args": "uint256[],address",
+        "mut": "nonpayable"
+      },
+      "cbffa754": {
+        "name": null,
+        "args": "uint256",
+        "mut": "nonpayable"
+      },
+      "cf35bdd0": {
+        "name": null,
+        "args": "uint256",
+        "mut": "view"
+      },
+      "cff0ab96": {
+        "name": null,
+        "args": "",
+        "mut": "view"
+      },
+      "d613cc26": {
+        "name": null,
+        "args": "",
+        "mut": "view"
+      },
+      "dd62ed3e": {
+        "name": null,
+        "args": "address,address",
+        "mut": "view"
+      },
+      "e1643f55": {
+        "name": null,
+        "args": "",
+        "mut": "view"
+      },
+      "e30bc40a": {
+        "name": null,
+        "args": "address,address,uint256,uint256,address,(uint256,uint256)[],uint256,address,bool",
+        "mut": "nonpayable"
+      },
+      "ea6b3bbb": {
+        "name": null,
+        "args": "",
+        "mut": "view"
+      },
+      "edec0530": {
+        "name": null,
+        "args": "address",
+        "mut": "view"
+      },
+      "f2fde38b": {
+        "name": null,
+        "args": "address",
+        "mut": "nonpayable"
+      }
+    }
+  },
+  "0xdf97b25a935eb72378e0c2d4dc15955ece612b49": {
+    "label": "FACTORY (create entrypoint)",
+    "funcs": {
+      "0676c1b7": {
+        "name": null,
+        "args": "",
+        "mut": "view"
+      },
+      "158b88ad": {
+        "name": null,
+        "args": "",
+        "mut": "view"
+      },
+      "166d10cc": {
+        "name": null,
+        "args": "",
+        "mut": "view"
+      },
+      "1c3913fc": {
+        "name": null,
+        "args": "address",
+        "mut": "view"
+      },
+      "1da730a6": {
+        "name": null,
+        "args": "address",
+        "mut": "nonpayable"
+      },
+      "20786fd0": {
+        "name": null,
+        "args": "",
+        "mut": "view"
+      },
+      "20a2de27": {
+        "name": null,
+        "args": "address",
+        "mut": "view"
+      },
+      "2ad37089": {
+        "name": null,
+        "args": "uint256",
+        "mut": "view"
+      },
+      "2c9115c7": {
+        "name": null,
+        "args": "uint256",
+        "mut": "view"
+      },
+      "2d2ca5dc": {
+        "name": null,
+        "args": "",
+        "mut": "view"
+      },
+      "3808ee41": {
+        "name": null,
+        "args": "address",
+        "mut": "nonpayable"
+      },
+      "3e805f0b": {
+        "name": null,
+        "args": "uint256",
+        "mut": "view"
+      },
+      "57581511": {
+        "name": null,
+        "args": "address",
+        "mut": "nonpayable"
+      },
+      "5b16ebb7": {
+        "name": null,
+        "args": "address",
+        "mut": "view"
+      },
+      "5b4426dc": {
+        "name": null,
+        "args": "address,bool",
+        "mut": "nonpayable"
+      },
+      "5c24cf50": {
+        "name": null,
+        "args": "address",
+        "mut": "view"
+      },
+      "6a146024": {
+        "name": null,
+        "args": "",
+        "mut": "view"
+      },
+      "6d86b478": {
+        "name": null,
+        "args": "",
+        "mut": "view"
+      },
+      "703d13e1": {
+        "name": null,
+        "args": "",
+        "mut": "view"
+      },
+      "70f2f216": {
+        "name": null,
+        "args": "bytes,bytes,address,(address,uint256)[],uint256",
+        "mut": "view"
+      },
+      "715018a6": {
+        "name": null,
+        "args": "",
+        "mut": "nonpayable"
+      },
+      "71da6753": {
+        "name": null,
+        "args": "address",
+        "mut": "view"
+      },
+      "79ba5097": {
+        "name": null,
+        "args": "",
+        "mut": "nonpayable"
+      },
+      "7d7d8dab": {
+        "name": null,
+        "args": "",
+        "mut": "view"
+      },
+      "8271017d": {
+        "name": null,
+        "args": "",
+        "mut": "view"
+      },
+      "8c2d741c": {
+        "name": null,
+        "args": "address",
+        "mut": "nonpayable"
+      },
+      "8c979c1b": {
+        "name": null,
+        "args": "",
+        "mut": "view"
+      },
+      "8d758520": {
+        "name": null,
+        "args": "address",
+        "mut": "view"
+      },
+      "8da5cb5b": {
+        "name": null,
+        "args": "",
+        "mut": "view"
+      },
+      "8eec5d70": {
+        "name": null,
+        "args": "",
+        "mut": "view"
+      },
+      "9a3a0939": {
+        "name": null,
+        "args": "uint256",
+        "mut": "view"
+      },
+      "9a93917c": {
+        "name": null,
+        "args": "address",
+        "mut": "view"
+      },
+      "9a94775d": {
+        "name": null,
+        "args": "address",
+        "mut": "view"
+      },
+      "a47bd76d": {
+        "name": null,
+        "args": "uint256[]",
+        "mut": "nonpayable"
+      },
+      "ac4afa38": {
+        "name": null,
+        "args": "uint256",
+        "mut": "view"
+      },
+      "ae1d3ed8": {
+        "name": null,
+        "args": "address[]",
+        "mut": "nonpayable"
+      },
+      "af35653f": {
+        "name": null,
+        "args": "uint256,uint256,bool,uint256,uint256,uint256,uint256",
+        "mut": "nonpayable"
+      },
+      "c6786f86": {
+        "name": null,
+        "args": "address",
+        "mut": "view"
+      },
+      "c6c1decd": {
+        "name": null,
+        "args": "",
+        "mut": "view"
+      },
+      "c8c2c29a": {
+        "name": null,
+        "args": "address",
+        "mut": "view"
+      },
+      "c9f6b527": {
+        "name": null,
+        "args": "address",
+        "mut": "nonpayable"
+      },
+      "d0c3e675": {
+        "name": null,
+        "args": "address,address",
+        "mut": "view"
+      },
+      "d141284a": {
+        "name": null,
+        "args": "uint256",
+        "mut": "view"
+      },
+      "d5ed6e95": {
+        "name": null,
+        "args": "address",
+        "mut": "view"
+      },
+      "d613cc26": {
+        "name": null,
+        "args": "",
+        "mut": "view"
+      },
+      "d88ff1f4": {
+        "name": null,
+        "args": "",
+        "mut": "view"
+      },
+      "e27e8482": {
+        "name": null,
+        "args": "address",
+        "mut": "nonpayable"
+      },
+      "e30c3978": {
+        "name": null,
+        "args": "",
+        "mut": "view"
+      },
+      "e9b2375b": {
+        "name": null,
+        "args": "address[]",
+        "mut": "nonpayable"
+      },
+      "e9d1b19c": {
+        "name": null,
+        "args": "uint256",
+        "mut": "view"
+      },
+      "f2fde38b": {
+        "name": null,
+        "args": "address",
+        "mut": "nonpayable"
+      }
+    }
+  },
+  "0xCa9a66Ab8E6cf6CBfc60dE98b3E2588fa1B713C3": {
+    "label": "CREATOR (deployed pool)",
+    "funcs": {
+      "5d726ca4": {
+        "name": null,
+        "args": "bytes,bytes,address,address,address,(address,uint256)[],uint256,uint256,bool,uint256,uint256,uint256,uint256,address,address,address,address,address",
+        "mut": "nonpayable"
+      }
+    }
+  },
+  "0xae9fe22cad4f3d9012d38c69a22675e0e4ed9757": {
+    "label": "ORACLE/MANAGER (create arg)",
+    "funcs": {
+      "01ffc9a7": {
+        "name": null,
+        "args": "bytes4",
+        "mut": "view"
+      },
+      "04f171e9": {
+        "name": null,
+        "args": "uint256,uint256,uint256,uint256",
+        "mut": "view"
+      },
+      "07fe30a6": {
+        "name": null,
+        "args": "",
+        "mut": "view"
+      },
+      "099e9d63": {
+        "name": null,
+        "args": "uint256",
+        "mut": "view"
+      },
+      "0bd85e1b": {
+        "name": null,
+        "args": "uint256,uint256,uint256",
+        "mut": "view"
+      },
+      "147e291f": {
+        "name": null,
+        "args": "",
+        "mut": "nonpayable"
+      },
+      "15a27c99": {
+        "name": null,
+        "args": "",
+        "mut": "view"
+      },
+      "16eacf2b": {
+        "name": null,
+        "args": "uint256,uint256,uint256",
+        "mut": "view"
+      },
+      "1ec473db": {
+        "name": null,
+        "args": "",
+        "mut": "view"
+      },
+      "20df4359": {
+        "name": null,
+        "args": "",
+        "mut": "view"
+      },
+      "248a9ca3": {
+        "name": null,
+        "args": "uint256",
+        "mut": "view"
+      },
+      "27c830a9": {
+        "name": null,
+        "args": "",
+        "mut": "view"
+      },
+      "2845c16a": {
+        "name": null,
+        "args": "",
+        "mut": "view"
+      },
+      "28ab2c9b": {
+        "name": null,
+        "args": "",
+        "mut": "view"
+      },
+      "2a7ea33b": {
+        "name": null,
+        "args": "uint256",
+        "mut": "view"
+      },
+      "2ee384cb": {
+        "name": null,
+        "args": "",
+        "mut": "view"
+      },
+      "2f2ff15d": {
+        "name": null,
+        "args": "uint256,address",
+        "mut": "nonpayable"
+      },
+      "36568abe": {
+        "name": null,
+        "args": "uint256,address",
+        "mut": "nonpayable"
+      },
+      "38a80447": {
+        "name": null,
+        "args": "",
+        "mut": "view"
+      },
+      "38b2718e": {
+        "name": null,
+        "args": "uint256",
+        "mut": "view"
+      },
+      "4479091d": {
+        "name": null,
+        "args": "bytes,uint256",
+        "mut": "nonpayable"
+      },
+      "44f196b9": {
+        "name": null,
+        "args": "",
+        "mut": "view"
+      },
+      "672ba933": {
+        "name": null,
+        "args": "address[],uint256[]",
+        "mut": "view"
+      },
+      "73878d35": {
+        "name": null,
+        "args": "uint256",
+        "mut": "view"
+      },
+      "76baac34": {
+        "name": null,
+        "args": "uint256",
+        "mut": "view"
+      },
+      "79502c55": {
+        "name": null,
+        "args": "",
+        "mut": "view"
+      },
+      "808dc47e": {
+        "name": null,
+        "args": "uint256,uint256",
+        "mut": "nonpayable"
+      },
+      "872f56ef": {
+        "name": null,
+        "args": "address",
+        "mut": "nonpayable"
+      },
+      "91846bab": {
+        "name": null,
+        "args": "",
+        "mut": "nonpayable"
+      },
+      "91d14854": {
+        "name": null,
+        "args": "uint256,address",
+        "mut": "view"
+      },
+      "94444b48": {
+        "name": null,
+        "args": "",
+        "mut": "view"
+      },
+      "9b521931": {
+        "name": null,
+        "args": "uint256",
+        "mut": "view"
+      },
+      "9e422447": {
+        "name": null,
+        "args": "uint256,uint256,uint256",
+        "mut": "view"
+      },
+      "a217fddf": {
+        "name": null,
+        "args": "",
+        "mut": "view"
+      },
+      "a4d19feb": {
+        "name": null,
+        "args": "",
+        "mut": "view"
+      },
+      "a85b4e0f": {
+        "name": null,
+        "args": "uint256,uint256,uint256",
+        "mut": "view"
+      },
+      "aab3d0d5": {
+        "name": null,
+        "args": "uint256[],uint256[]",
+        "mut": "view"
+      },
+      "ae12b175": {
+        "name": null,
+        "args": "uint256,uint256,uint256,uint256,uint256,uint256,uint256,uint256,uint256,uint256,uint256,uint256,uint256,uint256,uint256,uint256,uint256,uint256,uint256,uint256,uint256,uint256,uint256,uint256,uint256,uint256,uint256,uint256,uint256,uint256,uint256,uint8,uint256,uint256,uint256,uint256,uint256,uint256,uint256,uint256,uint256,uint256,uint256",
+        "mut": "nonpayable"
+      },
+      "b0459ca2": {
+        "name": null,
+        "args": "",
+        "mut": "view"
+      },
+      "b1319812": {
+        "name": null,
+        "args": "address",
+        "mut": "view"
+      },
+      "b86ec9e7": {
+        "name": null,
+        "args": "uint256,uint256,uint256",
+        "mut": "view"
+      },
+      "bcf44cab": {
+        "name": null,
+        "args": "address,uint256",
+        "mut": "view"
+      },
+      "c3257131": {
+        "name": null,
+        "args": "address,uint256",
+        "mut": "view"
+      },
+      "c5a0bad5": {
+        "name": null,
+        "args": "uint256",
+        "mut": "view"
+      },
+      "cd882ace": {
+        "name": null,
+        "args": "",
+        "mut": "view"
+      },
+      "d547741f": {
+        "name": null,
+        "args": "uint256,address",
+        "mut": "nonpayable"
+      },
+      "dac0eb07": {
+        "name": null,
+        "args": "uint256",
+        "mut": "view"
+      },
+      "e065d193": {
+        "name": null,
+        "args": "",
+        "mut": "view"
+      },
+      "e093a157": {
+        "name": null,
+        "args": "uint256,uint256",
+        "mut": "view"
+      },
+      "e1966fc4": {
+        "name": null,
+        "args": "uint256",
+        "mut": "view"
+      },
+      "e1b9b1c4": {
+        "name": null,
+        "args": "",
+        "mut": "view"
+      },
+      "ebf279d3": {
+        "name": null,
+        "args": "uint256,uint256",
+        "mut": "view"
+      },
+      "f1443da0": {
+        "name": null,
+        "args": "",
+        "mut": "view"
+      },
+      "f6392d22": {
+        "name": null,
+        "args": "uint256,uint256",
+        "mut": "view"
+      },
+      "f8294c5d": {
+        "name": null,
+        "args": "",
+        "mut": "view"
+      }
+    }
+  },
+  "0x552338adae47906FBE6DB76Bc8CC776958EF5621": {
+    "label": "REGISTRY (log ref)",
+    "funcs": {
+      "20d40ca0": {
+        "name": null,
+        "args": "address,uint8,uint256,uint256,uint256,uint256,uint256,(address,uint8,uint256,uint256,uint256,uint256)[],uint256,uint256,uint256,bool,uint256,uint256,uint256,uint256,(address,uint256)[],address,address,address,address",
+        "mut": "nonpayable"
+      },
+      "367d4e4d": {
+        "name": null,
+        "args": "uint256,address,uint8,uint256,uint256,uint256,uint256,address,uint8,uint256,uint256,uint256,uint256,uint256,uint256,bool,uint256,uint256,uint256,uint256,address,(address,uint256)[],bool,address,address,address,bool",
+        "mut": "nonpayable"
+      },
+      "3963f158": {
+        "name": null,
+        "args": "address,uint8,uint256,uint256,uint256,uint256,address,uint8,uint256,uint256,uint256,uint256,address,uint8,uint256,uint256,uint256,uint256,address,uint8,uint256,uint256,uint256,uint256,uint256,uint256,bool,uint256,uint256,uint256,uint256,(address,uint256)[],uint256,address",
+        "mut": "nonpayable"
+      },
+      "431db7f7": {
+        "name": null,
+        "args": "address,uint8,uint256,uint256,uint256,uint256,uint256,(address,uint8,uint256,uint256,uint256,uint256)[],uint256,uint256,uint256,bool,uint256,uint256,uint256,uint256,(address,uint256)[],address,address,address,address",
+        "mut": "nonpayable"
+      },
+      "485cc955": {
+        "name": null,
+        "args": "address,address",
+        "mut": "nonpayable"
+      },
+      "578bd2b2": {
+        "name": null,
+        "args": "address",
+        "mut": "nonpayable"
+      },
+      "715018a6": {
+        "name": null,
+        "args": "",
+        "mut": "nonpayable"
+      },
+      "7995aa0c": {
+        "name": null,
+        "args": "address,uint8,uint256,uint256,uint256,uint256,address,uint8,uint256,uint256,uint256,uint256,uint256,uint256,bool,uint256,uint256,uint256,uint256,uint256,(address,uint256)[],address,address,address,address,bool",
+        "mut": "nonpayable"
+      },
+      "7e72c7d7": {
+        "name": null,
+        "args": "address",
+        "mut": "nonpayable"
+      },
+      "8da5cb5b": {
+        "name": null,
+        "args": "",
+        "mut": "view"
+      },
+      "941723cc": {
+        "name": null,
+        "args": "",
+        "mut": "view"
+      },
+      "abd90846": {
+        "name": null,
+        "args": "address",
+        "mut": "nonpayable"
+      },
+      "d3739166": {
+        "name": null,
+        "args": "address,uint8,uint256,uint256,uint256,uint256,address,uint8,uint256,uint256,uint256,uint256,uint256,uint256,bool,uint256,uint256,uint256,uint256,uint256,(address,uint256)[],address,address,address,address,bool",
+        "mut": "nonpayable"
+      },
+      "e816b393": {
+        "name": null,
+        "args": "address",
+        "mut": "view"
+      },
+      "f2fde38b": {
+        "name": null,
+        "args": "address",
+        "mut": "nonpayable"
+      }
+    }
+  }
+}

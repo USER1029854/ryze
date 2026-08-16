@@ -1,0 +1,4 @@
+cbBTC FiatTokenV2_1 (Coinbase) — pool reserve token
+Address: 0x7458bfDC30034EB860B265E6068121D18Fa5Aa72 (impl of proxy 0xcbb7c0...) (Base 8453)
+Verified source fetched from Etherscan V2 / Blockscout.
+ContractName: FiatTokenV2_1
