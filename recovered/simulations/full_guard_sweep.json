@@ -1,0 +1,1030 @@
+{
+  "LPStaking": {
+    "0x0230ed15": {
+      "name": "whitelistRewardToken",
+      "args": "address",
+      "unpriv": "AccessControlUnauthorized"
+    },
+    "0x2e17de78": {
+      "name": "unstake",
+      "args": "uint256",
+      "unpriv": "InvalidAmount"
+    },
+    "0x2ee40908": {
+      "name": "stakeFor",
+      "args": "address,uint256",
+      "unpriv": "custom_d92e233d"
+    },
+    "0x2f2ff15d": {
+      "name": "grantRole",
+      "args": "uint256,address",
+      "unpriv": "AccessControlUnauthorized"
+    },
+    "0x36568abe": {
+      "name": "renounceRole",
+      "args": "uint256,address",
+      "unpriv": "revert custom 0x6697b232"
+    },
+    "0x3d509c97": {
+      "name": "removeRewardToken",
+      "args": "address",
+      "unpriv": "AccessControlUnauthorized"
+    },
+    "0x400d18c5": {
+      "name": null,
+      "args": "address,uint256,uint256[]",
+      "unpriv": "OnlyRouter"
+    },
+    "0x80e59f8d": {
+      "name": null,
+      "args": "address,bool",
+      "unpriv": "AccessControlUnauthorized"
+    },
+    "0x8dcb4061": {
+      "name": "stakeAll",
+      "args": "",
+      "unpriv": "InvalidAmount"
+    },
+    "0xa694fc3a": {
+      "name": "stake",
+      "args": "uint256",
+      "unpriv": "InvalidAmount"
+    },
+    "0xa8031a1d": {
+      "name": "distributeRewards",
+      "args": "address,uint256",
+      "unpriv": "revert custom 0x2c9f5c64"
+    },
+    "0xb2118a8d": {
+      "name": "rescueERC20",
+      "args": "address,address,uint256",
+      "unpriv": "AccessControlUnauthorized"
+    },
+    "0xc0d78655": {
+      "name": "setRouter",
+      "args": "address",
+      "unpriv": "AccessControlUnauthorized"
+    },
+    "0xd547741f": {
+      "name": "revokeRole",
+      "args": "uint256,address",
+      "unpriv": "AccessControlUnauthorized"
+    },
+    "0xdb2e21bc": {
+      "name": "emergencyWithdraw",
+      "args": "",
+      "unpriv": "InvalidAmount"
+    },
+    "0xf1e42ccd": {
+      "name": "claimRewards",
+      "args": "address,address",
+      "unpriv": "custom_d92e233d"
+    }
+  },
+  "PoolMathLib (delegatecall)": {
+    "0x1ebe5ba8": {
+      "name": null,
+      "args": "uint256,uint256[],address,uint256,uint256,bool",
+      "unpriv": "InvalidAmount"
+    },
+    "0x866de5f5": {
+      "name": null,
+      "args": "address,uint256,address,uint256,address,uint256,address,uint256,address,uint256,uint256,uint256,address,address,address,uint256,uint256,uint256,uint256,uint256,uint256,uint256,uint256,address",
+      "unpriv": "revert: execution reverted"
+    },
+    "0x9b00081e": {
+      "name": null,
+      "args": "uint256[],uint256,address,uint256,uint256,bool",
+      "unpriv": "InvalidAmount"
+    }
+  },
+  "PriceStoreLib (delegatecall)": {
+    "0x1673ce4a": {
+      "name": null,
+      "args": "address,uint8,uint256,uint256,uint256,uint256,address,uint8,uint256,uint256,uint256,uint256,uint256,uint256,bool,uint256,uint256,uint256,uint256,uint256,(address,uint256)[],address,address,address,address,bool",
+      "unpriv": "custom_0abc123b"
+    },
+    "0x3407423e": {
+      "name": null,
+      "args": "",
+      "unpriv": "OK"
+    },
+    "0x3d8922bc": {
+      "name": "MAX_SWAP_FEE_WAD",
+      "args": "",
+      "unpriv": "OK"
+    },
+    "0x574a6c22": {
+      "name": null,
+      "args": "",
+      "unpriv": "OK"
+    },
+    "0x5a0cbac1": {
+      "name": null,
+      "args": "address,uint8,uint256,uint256,uint256,uint256,address,uint8,uint256,uint256,uint256,uint256,(address,bool)[]",
+      "unpriv": "custom_0abc123b"
+    },
+    "0x6a146024": {
+      "name": "WAD",
+      "args": "",
+      "unpriv": "OK"
+    },
+    "0x6c71994f": {
+      "name": null,
+      "args": "address,uint8,uint256,uint256,uint256,uint256,address,uint8,uint256,uint256,uint256,uint256,uint256,uint256,bool,uint256,uint256,uint256,uint256,uint256,(address,uint256)[],address,address,address,address,bool",
+      "unpriv": "custom_0abc123b"
+    },
+    "0x719d393a": {
+      "name": null,
+      "args": "address,uint8,uint256,uint256,uint256,uint256,address,uint8,uint256,uint256,uint256,uint256,address,uint8,uint256,uint256,uint256,uint256,address,uint8,uint256,uint256,uint256,uint256,uint256,uint256,bool,uint256,uint256,uint256,uint256,(address,bool)[],uint256,address",
+      "unpriv": "custom_0abc123b"
+    },
+    "0x94ec8155": {
+      "name": null,
+      "args": "",
+      "unpriv": "OK"
+    }
+  },
+  "PriceStore slot22": {
+    "0x0ad19894": {
+      "name": null,
+      "args": "address,uint256",
+      "unpriv": "OwnableUnauthorizedAccount"
+    },
+    "0x20d40ca0": {
+      "name": null,
+      "args": "address,uint8,uint256,uint256,uint256,uint256,uint256,(address,uint8,uint256,uint256,uint256,uint256)[],uint256,uint256,uint256,bool,uint256,uint256,uint256,uint256,(address,uint256)[],address,address,address,address",
+      "unpriv": "revert custom 0xe9725732"
+    },
+    "0x367d4e4d": {
+      "name": null,
+      "args": "uint256,address,uint8,uint256,uint256,uint256,uint256,address,uint8,uint256,uint256,uint256,uint256,uint256,uint256,bool,uint256,uint256,uint256,uint256,address,(address,uint256)[],bool,address,address,address,bool",
+      "unpriv": "revert custom 0xe9725732"
+    },
+    "0x3963f158": {
+      "name": null,
+      "args": "address,uint8,uint256,uint256,uint256,uint256,address,uint8,uint256,uint256,uint256,uint256,address,uint8,uint256,uint256,uint256,uint256,address,uint8,uint256,uint256,uint256,uint256,uint256,uint256,bool,uint256,uint256,uint256,uint256,(address,uint256)[],uint256,address",
+      "unpriv": "custom_0abc123b"
+    },
+    "0x431db7f7": {
+      "name": null,
+      "args": "address,uint8,uint256,uint256,uint256,uint256,uint256,(address,uint8,uint256,uint256,uint256,uint256)[],uint256,uint256,uint256,bool,uint256,uint256,uint256,uint256,(address,uint256)[],address,address,address,address",
+      "unpriv": "custom_0abc123b"
+    },
+    "0x485cc955": {
+      "name": "initialize",
+      "args": "address,address",
+      "unpriv": "InvalidInitialization"
+    },
+    "0x578bd2b2": {
+      "name": null,
+      "args": "address",
+      "unpriv": "OwnableUnauthorizedAccount"
+    },
+    "0x715018a6": {
+      "name": "renounceOwnership",
+      "args": "",
+      "unpriv": "OwnableUnauthorizedAccount"
+    },
+    "0x7995aa0c": {
+      "name": null,
+      "args": "address,uint8,uint256,uint256,uint256,uint256,address,uint8,uint256,uint256,uint256,uint256,uint256,uint256,bool,uint256,uint256,uint256,uint256,uint256,(address,uint256)[],address,address,address,address,bool",
+      "unpriv": "custom_0abc123b"
+    },
+    "0x7e72c7d7": {
+      "name": "deregisterPool",
+      "args": "address",
+      "unpriv": "OwnableUnauthorizedAccount"
+    },
+    "0xabd90846": {
+      "name": "registerPool",
+      "args": "address",
+      "unpriv": "NotPoolRegistrar"
+    },
+    "0xd3739166": {
+      "name": null,
+      "args": "address,uint8,uint256,uint256,uint256,uint256,address,uint8,uint256,uint256,uint256,uint256,uint256,uint256,bool,uint256,uint256,uint256,uint256,uint256,(address,uint256)[],address,address,address,address,bool",
+      "unpriv": "custom_0abc123b"
+    },
+    "0xf2fde38b": {
+      "name": "transferOwnership",
+      "args": "address",
+      "unpriv": "OwnableUnauthorizedAccount"
+    }
+  },
+  "OracleManager (pool)": {
+    "0x147e291f": {
+      "name": "toggleEmergencyPause",
+      "args": "",
+      "unpriv": "revert custom 0x82b42900"
+    },
+    "0x2f2ff15d": {
+      "name": "grantRole",
+      "args": "uint256,address",
+      "unpriv": "AccessControlUnauthorized"
+    },
+    "0x36568abe": {
+      "name": "renounceRole",
+      "args": "uint256,address",
+      "unpriv": "revert custom 0x6697b232"
+    },
+    "0x4479091d": {
+      "name": null,
+      "args": "bytes,uint256",
+      "unpriv": "revert custom 0x82b42900"
+    },
+    "0x808dc47e": {
+      "name": null,
+      "args": "uint256,uint256",
+      "unpriv": "revert custom 0x82b42900"
+    },
+    "0x872f56ef": {
+      "name": null,
+      "args": "address",
+      "unpriv": "AccessControlUnauthorized"
+    },
+    "0x91846bab": {
+      "name": null,
+      "args": "",
+      "unpriv": "revert custom 0x82b42900"
+    },
+    "0xae12b175": {
+      "name": null,
+      "args": "uint256,uint256,uint256,uint256,uint256,uint256,uint256,uint256,uint256,uint256,uint256,uint256,uint256,uint256,uint256,uint256,uint256,uint256,uint256,uint256,uint256,uint256,uint256,uint256,uint256,uint256,uint256,uint256,uint256,uint256,uint256,uint8,uint256,uint256,uint256,uint256,uint256,uint256,uint256,uint256,uint256,uint256,uint256",
+      "unpriv": "revert custom 0x82b42900"
+    },
+    "0xd547741f": {
+      "name": "revokeRole",
+      "args": "uint256,address",
+      "unpriv": "AccessControlUnauthorized"
+    }
+  },
+  "PoolFactory": {
+    "0x1da730a6": {
+      "name": "removePoolCreator",
+      "args": "address",
+      "unpriv": "OwnableUnauthorizedAccount"
+    },
+    "0x3808ee41": {
+      "name": null,
+      "args": "address",
+      "unpriv": "OwnableUnauthorizedAccount"
+    },
+    "0x57581511": {
+      "name": "addQuoteToken",
+      "args": "address",
+      "unpriv": "OwnableUnauthorizedAccount"
+    },
+    "0x5b4426dc": {
+      "name": null,
+      "args": "address,bool",
+      "unpriv": "OwnableUnauthorizedAccount"
+    },
+    "0x715018a6": {
+      "name": "renounceOwnership",
+      "args": "",
+      "unpriv": "OwnableUnauthorizedAccount"
+    },
+    "0x79ba5097": {
+      "name": "acceptOwnership",
+      "args": "",
+      "unpriv": "OwnableUnauthorizedAccount"
+    },
+    "0x8c2d741c": {
+      "name": "addPoolCreator",
+      "args": "address",
+      "unpriv": "OwnableUnauthorizedAccount"
+    },
+    "0xa47bd76d": {
+      "name": null,
+      "args": "uint256[]",
+      "unpriv": "revert Error(\"FACTORY: Not authorized feeder\")"
+    },
+    "0xae1d3ed8": {
+      "name": null,
+      "args": "address[]",
+      "unpriv": "OwnableUnauthorizedAccount"
+    },
+    "0xaf35653f": {
+      "name": null,
+      "args": "uint256,uint256,bool,uint256,uint256,uint256,uint256",
+      "unpriv": "OwnableUnauthorizedAccount"
+    },
+    "0xc9f6b527": {
+      "name": "removeQuoteToken",
+      "args": "address",
+      "unpriv": "OwnableUnauthorizedAccount"
+    },
+    "0xe27e8482": {
+      "name": null,
+      "args": "address",
+      "unpriv": "OwnableUnauthorizedAccount"
+    },
+    "0xe9b2375b": {
+      "name": null,
+      "args": "address[]",
+      "unpriv": "OwnableUnauthorizedAccount"
+    },
+    "0xf2fde38b": {
+      "name": "transferOwnership",
+      "args": "address",
+      "unpriv": "OwnableUnauthorizedAccount"
+    }
+  },
+  "Registry (factory)": {
+    "0x20d40ca0": {
+      "name": null,
+      "args": "address,uint8,uint256,uint256,uint256,uint256,uint256,(address,uint8,uint256,uint256,uint256,uint256)[],uint256,uint256,uint256,bool,uint256,uint256,uint256,uint256,(address,uint256)[],address,address,address,address",
+      "unpriv": "revert custom 0xe9725732"
+    },
+    "0x367d4e4d": {
+      "name": null,
+      "args": "uint256,address,uint8,uint256,uint256,uint256,uint256,address,uint8,uint256,uint256,uint256,uint256,uint256,uint256,bool,uint256,uint256,uint256,uint256,address,(address,uint256)[],bool,address,address,address,bool",
+      "unpriv": "revert custom 0xe9725732"
+    },
+    "0x3963f158": {
+      "name": null,
+      "args": "address,uint8,uint256,uint256,uint256,uint256,address,uint8,uint256,uint256,uint256,uint256,address,uint8,uint256,uint256,uint256,uint256,address,uint8,uint256,uint256,uint256,uint256,uint256,uint256,bool,uint256,uint256,uint256,uint256,(address,uint256)[],uint256,address",
+      "unpriv": "custom_0abc123b"
+    },
+    "0x431db7f7": {
+      "name": null,
+      "args": "address,uint8,uint256,uint256,uint256,uint256,uint256,(address,uint8,uint256,uint256,uint256,uint256)[],uint256,uint256,uint256,bool,uint256,uint256,uint256,uint256,(address,uint256)[],address,address,address,address",
+      "unpriv": "custom_0abc123b"
+    },
+    "0x485cc955": {
+      "name": "initialize",
+      "args": "address,address",
+      "unpriv": "InvalidInitialization"
+    },
+    "0x578bd2b2": {
+      "name": null,
+      "args": "address",
+      "unpriv": "OwnableUnauthorizedAccount"
+    },
+    "0x715018a6": {
+      "name": "renounceOwnership",
+      "args": "",
+      "unpriv": "OwnableUnauthorizedAccount"
+    },
+    "0x7995aa0c": {
+      "name": null,
+      "args": "address,uint8,uint256,uint256,uint256,uint256,address,uint8,uint256,uint256,uint256,uint256,uint256,uint256,bool,uint256,uint256,uint256,uint256,uint256,(address,uint256)[],address,address,address,address,bool",
+      "unpriv": "custom_0abc123b"
+    },
+    "0x7e72c7d7": {
+      "name": "deregisterPool",
+      "args": "address",
+      "unpriv": "OwnableUnauthorizedAccount"
+    },
+    "0xabd90846": {
+      "name": "registerPool",
+      "args": "address",
+      "unpriv": "NotPoolRegistrar"
+    },
+    "0xd3739166": {
+      "name": null,
+      "args": "address,uint8,uint256,uint256,uint256,uint256,address,uint8,uint256,uint256,uint256,uint256,uint256,uint256,bool,uint256,uint256,uint256,uint256,uint256,(address,uint256)[],address,address,address,address,bool",
+      "unpriv": "custom_0abc123b"
+    },
+    "0xf2fde38b": {
+      "name": "transferOwnership",
+      "args": "address",
+      "unpriv": "OwnableUnauthorizedAccount"
+    }
+  },
+  "SharedComponent": {
+    "0x096db53b": {
+      "name": null,
+      "args": "address,address,uint256,uint256,uint256,bool,address,address",
+      "unpriv": "revert custom 0xdd48e074"
+    },
+    "0x30ad9a88": {
+      "name": null,
+      "args": "address,bool",
+      "unpriv": "OwnableUnauthorizedAccount"
+    },
+    "0x50bc2e96": {
+      "name": null,
+      "args": "address,bool",
+      "unpriv": "OwnableUnauthorizedAccount"
+    },
+    "0x715018a6": {
+      "name": "renounceOwnership",
+      "args": "",
+      "unpriv": "OwnableUnauthorizedAccount"
+    },
+    "0x80d433f5": {
+      "name": null,
+      "args": "address",
+      "unpriv": "revert: execution reverted"
+    },
+    "0xa0ec0e57": {
+      "name": "resetSession",
+      "args": "address",
+      "unpriv": "OK"
+    },
+    "0xd3c907a6": {
+      "name": null,
+      "args": "address",
+      "unpriv": "OwnableUnauthorizedAccount"
+    },
+    "0xf2fde38b": {
+      "name": "transferOwnership",
+      "args": "address",
+      "unpriv": "OwnableUnauthorizedAccount"
+    }
+  },
+  "QuoterHelper": {},
+  "PoolDeployer": {
+    "0x5d726ca4": {
+      "name": null,
+      "args": "bytes,bytes,address,address,address,(address,uint256)[],uint256,uint256,bool,uint256,uint256,uint256,uint256,address,address,address,address,address",
+      "unpriv": "revert custom 0x1e4fbdf7"
+    }
+  },
+  "MultiHopRouter (old)": {
+    "0x3af2dc3e": {
+      "name": null,
+      "args": "uint256",
+      "unpriv": "revert: execution reverted"
+    },
+    "0x5eeed917": {
+      "name": null,
+      "args": "address,address",
+      "unpriv": "OwnableUnauthorizedAccount"
+    },
+    "0x61c2145a": {
+      "name": null,
+      "args": "uint256",
+      "unpriv": "revert: execution reverted"
+    },
+    "0x715018a6": {
+      "name": "renounceOwnership",
+      "args": "",
+      "unpriv": "OwnableUnauthorizedAccount"
+    },
+    "0x7adbf973": {
+      "name": "setOracle",
+      "args": "address",
+      "unpriv": "OwnableUnauthorizedAccount"
+    },
+    "0x806da666": {
+      "name": null,
+      "args": "address",
+      "unpriv": "revert: execution reverted"
+    },
+    "0x83026f21": {
+      "name": null,
+      "args": "uint256[],uint256[],(uint256,uint256,uint256,uint256,uint256,uint256)[]",
+      "unpriv": "revert custom 0x584a7938"
+    },
+    "0x8aaf2a21": {
+      "name": "setIntentFee",
+      "args": "uint256",
+      "unpriv": "OwnableUnauthorizedAccount"
+    },
+    "0x8b4a6f23": {
+      "name": "setMaxHops",
+      "args": "uint8",
+      "unpriv": "OwnableUnauthorizedAccount"
+    },
+    "0x919f1801": {
+      "name": null,
+      "args": "uint256[],uint256[],(uint256,uint256,uint256,uint256,uint256,uint256)[]",
+      "unpriv": "revert custom 0x584a7938"
+    },
+    "0x93bc1937": {
+      "name": null,
+      "args": "(uint256,uint256,uint256,uint256,uint256,uint256,uint256,uint256,uint256,uint256,uint256)[],uint256[],(uint256,uint256,uint256,uint256,uint256,uint256)[]",
+      "unpriv": "revert custom 0x584a7938"
+    },
+    "0xa42dce80": {
+      "name": "setFeeCollector",
+      "args": "address",
+      "unpriv": "OwnableUnauthorizedAccount"
+    },
+    "0xba53bc31": {
+      "name": null,
+      "args": "uint256",
+      "unpriv": "OwnableUnauthorizedAccount"
+    },
+    "0xbfdad62e": {
+      "name": null,
+      "args": "bool",
+      "unpriv": "OwnableUnauthorizedAccount"
+    },
+    "0xc8e3860b": {
+      "name": null,
+      "args": "address,bool",
+      "unpriv": "OwnableUnauthorizedAccount"
+    },
+    "0xe3c4cab4": {
+      "name": null,
+      "args": "address",
+      "unpriv": "revert: execution reverted"
+    },
+    "0xe428d25c": {
+      "name": null,
+      "args": "uint256[],uint256[],(uint256,uint256,uint256,uint256,uint256,uint256)[]",
+      "unpriv": "revert custom 0x584a7938"
+    },
+    "0xf155123d": {
+      "name": null,
+      "args": "",
+      "unpriv": "revert: execution reverted"
+    },
+    "0xf2fde38b": {
+      "name": "transferOwnership",
+      "args": "address",
+      "unpriv": "OwnableUnauthorizedAccount"
+    }
+  },
+  "PriceStore slot23": {
+    "0x0ad19894": {
+      "name": null,
+      "args": "address,uint256",
+      "unpriv": "OwnableUnauthorizedAccount"
+    },
+    "0x20d40ca0": {
+      "name": null,
+      "args": "address,uint8,uint256,uint256,uint256,uint256,uint256,(address,uint8,uint256,uint256,uint256,uint256)[],uint256,uint256,uint256,bool,uint256,uint256,uint256,uint256,(address,uint256)[],address,address,address,address",
+      "unpriv": "revert custom 0xe9725732"
+    },
+    "0x367d4e4d": {
+      "name": null,
+      "args": "uint256,address,uint8,uint256,uint256,uint256,uint256,address,uint8,uint256,uint256,uint256,uint256,uint256,uint256,bool,uint256,uint256,uint256,uint256,address,(address,uint256)[],bool,address,address,address,bool",
+      "unpriv": "revert custom 0xe9725732"
+    },
+    "0x3963f158": {
+      "name": null,
+      "args": "address,uint8,uint256,uint256,uint256,uint256,address,uint8,uint256,uint256,uint256,uint256,address,uint8,uint256,uint256,uint256,uint256,address,uint8,uint256,uint256,uint256,uint256,uint256,uint256,bool,uint256,uint256,uint256,uint256,(address,uint256)[],uint256,address",
+      "unpriv": "custom_0abc123b"
+    },
+    "0x431db7f7": {
+      "name": null,
+      "args": "address,uint8,uint256,uint256,uint256,uint256,uint256,(address,uint8,uint256,uint256,uint256,uint256)[],uint256,uint256,uint256,bool,uint256,uint256,uint256,uint256,(address,uint256)[],address,address,address,address",
+      "unpriv": "custom_0abc123b"
+    },
+    "0x485cc955": {
+      "name": "initialize",
+      "args": "address,address",
+      "unpriv": "InvalidInitialization"
+    },
+    "0x578bd2b2": {
+      "name": null,
+      "args": "address",
+      "unpriv": "OwnableUnauthorizedAccount"
+    },
+    "0x715018a6": {
+      "name": "renounceOwnership",
+      "args": "",
+      "unpriv": "OwnableUnauthorizedAccount"
+    },
+    "0x7995aa0c": {
+      "name": null,
+      "args": "address,uint8,uint256,uint256,uint256,uint256,address,uint8,uint256,uint256,uint256,uint256,uint256,uint256,bool,uint256,uint256,uint256,uint256,uint256,(address,uint256)[],address,address,address,address,bool",
+      "unpriv": "custom_0abc123b"
+    },
+    "0x7e72c7d7": {
+      "name": "deregisterPool",
+      "args": "address",
+      "unpriv": "OwnableUnauthorizedAccount"
+    },
+    "0xabd90846": {
+      "name": "registerPool",
+      "args": "address",
+      "unpriv": "NotPoolRegistrar"
+    },
+    "0xd3739166": {
+      "name": null,
+      "args": "address,uint8,uint256,uint256,uint256,uint256,address,uint8,uint256,uint256,uint256,uint256,uint256,uint256,bool,uint256,uint256,uint256,uint256,uint256,(address,uint256)[],address,address,address,address,bool",
+      "unpriv": "custom_0abc123b"
+    },
+    "0xf2fde38b": {
+      "name": "transferOwnership",
+      "args": "address",
+      "unpriv": "OwnableUnauthorizedAccount"
+    }
+  },
+  "OracleManager (createArg)": {
+    "0x147e291f": {
+      "name": "toggleEmergencyPause",
+      "args": "",
+      "unpriv": "revert custom 0x82b42900"
+    },
+    "0x2f2ff15d": {
+      "name": "grantRole",
+      "args": "uint256,address",
+      "unpriv": "AccessControlUnauthorized"
+    },
+    "0x36568abe": {
+      "name": "renounceRole",
+      "args": "uint256,address",
+      "unpriv": "revert custom 0x6697b232"
+    },
+    "0x4479091d": {
+      "name": null,
+      "args": "bytes,uint256",
+      "unpriv": "revert custom 0x82b42900"
+    },
+    "0x808dc47e": {
+      "name": null,
+      "args": "uint256,uint256",
+      "unpriv": "revert custom 0x82b42900"
+    },
+    "0x872f56ef": {
+      "name": null,
+      "args": "address",
+      "unpriv": "AccessControlUnauthorized"
+    },
+    "0x91846bab": {
+      "name": null,
+      "args": "",
+      "unpriv": "revert custom 0x82b42900"
+    },
+    "0xae12b175": {
+      "name": null,
+      "args": "uint256,uint256,uint256,uint256,uint256,uint256,uint256,uint256,uint256,uint256,uint256,uint256,uint256,uint256,uint256,uint256,uint256,uint256,uint256,uint256,uint256,uint256,uint256,uint256,uint256,uint256,uint256,uint256,uint256,uint256,uint256,uint8,uint256,uint256,uint256,uint256,uint256,uint256,uint256,uint256,uint256,uint256,uint256",
+      "unpriv": "revert custom 0x82b42900"
+    },
+    "0xd547741f": {
+      "name": "revokeRole",
+      "args": "uint256,address",
+      "unpriv": "AccessControlUnauthorized"
+    }
+  },
+  "Registry (early)": {
+    "0x20d40ca0": {
+      "name": null,
+      "args": "address,uint8,uint256,uint256,uint256,uint256,uint256,(address,uint8,uint256,uint256,uint256,uint256)[],uint256,uint256,uint256,bool,uint256,uint256,uint256,uint256,(address,uint256)[],address,address,address,address",
+      "unpriv": "revert custom 0xe9725732"
+    },
+    "0x367d4e4d": {
+      "name": null,
+      "args": "uint256,address,uint8,uint256,uint256,uint256,uint256,address,uint8,uint256,uint256,uint256,uint256,uint256,uint256,bool,uint256,uint256,uint256,uint256,address,(address,uint256)[],bool,address,address,address,bool",
+      "unpriv": "revert custom 0xe9725732"
+    },
+    "0x3963f158": {
+      "name": null,
+      "args": "address,uint8,uint256,uint256,uint256,uint256,address,uint8,uint256,uint256,uint256,uint256,address,uint8,uint256,uint256,uint256,uint256,address,uint8,uint256,uint256,uint256,uint256,uint256,uint256,bool,uint256,uint256,uint256,uint256,(address,uint256)[],uint256,address",
+      "unpriv": "custom_0abc123b"
+    },
+    "0x431db7f7": {
+      "name": null,
+      "args": "address,uint8,uint256,uint256,uint256,uint256,uint256,(address,uint8,uint256,uint256,uint256,uint256)[],uint256,uint256,uint256,bool,uint256,uint256,uint256,uint256,(address,uint256)[],address,address,address,address",
+      "unpriv": "custom_0abc123b"
+    },
+    "0x485cc955": {
+      "name": "initialize",
+      "args": "address,address",
+      "unpriv": "InvalidInitialization"
+    },
+    "0x578bd2b2": {
+      "name": null,
+      "args": "address",
+      "unpriv": "OwnableUnauthorizedAccount"
+    },
+    "0x715018a6": {
+      "name": "renounceOwnership",
+      "args": "",
+      "unpriv": "OwnableUnauthorizedAccount"
+    },
+    "0x7995aa0c": {
+      "name": null,
+      "args": "address,uint8,uint256,uint256,uint256,uint256,address,uint8,uint256,uint256,uint256,uint256,uint256,uint256,bool,uint256,uint256,uint256,uint256,uint256,(address,uint256)[],address,address,address,address,bool",
+      "unpriv": "custom_0abc123b"
+    },
+    "0x7e72c7d7": {
+      "name": "deregisterPool",
+      "args": "address",
+      "unpriv": "OwnableUnauthorizedAccount"
+    },
+    "0xabd90846": {
+      "name": "registerPool",
+      "args": "address",
+      "unpriv": "NotPoolRegistrar"
+    },
+    "0xd3739166": {
+      "name": null,
+      "args": "address,uint8,uint256,uint256,uint256,uint256,address,uint8,uint256,uint256,uint256,uint256,uint256,uint256,bool,uint256,uint256,uint256,uint256,uint256,(address,uint256)[],address,address,address,address,bool",
+      "unpriv": "custom_0abc123b"
+    },
+    "0xf2fde38b": {
+      "name": "transferOwnership",
+      "args": "address",
+      "unpriv": "OwnableUnauthorizedAccount"
+    }
+  },
+  "RyzePool (TARGET)": {
+    "0x032e6d01": {
+      "name": null,
+      "args": "uint256,uint256,uint256,uint256",
+      "unpriv": "OwnableUnauthorizedAccount"
+    },
+    "0x095ea7b3": {
+      "name": "approve",
+      "args": "address,uint256",
+      "unpriv": "revert custom 0x94280d62"
+    },
+    "0x0a0a4189": {
+      "name": "burnLPTokens",
+      "args": "uint256",
+      "unpriv": "InvalidAuth"
+    },
+    "0x0ada9e86": {
+      "name": null,
+      "args": "uint256,uint256,bool,uint256,uint256,uint256,uint256",
+      "unpriv": "OwnableUnauthorizedAccount"
+    },
+    "0x181f444e": {
+      "name": null,
+      "args": "uint256[],uint256,address,(uint256,uint256)[]",
+      "unpriv": "InvalidAuth"
+    },
+    "0x1b76262a": {
+      "name": null,
+      "args": "address,bool",
+      "unpriv": "OwnableUnauthorizedAccount"
+    },
+    "0x23b872dd": {
+      "name": "transferFrom",
+      "args": "address,address,uint256",
+      "unpriv": "revert custom 0xe602df05"
+    },
+    "0x25454dc7": {
+      "name": null,
+      "args": "address,address,uint256",
+      "unpriv": "InvalidAuth"
+    },
+    "0x327d4ca5": {
+      "name": null,
+      "args": "address,uint256,uint256,address,(uint256,uint256)[],address",
+      "unpriv": "InvalidAuth"
+    },
+    "0x334c1439": {
+      "name": "updateAddresses",
+      "args": "address,address,address",
+      "unpriv": "OwnableUnauthorizedAccount"
+    },
+    "0x6700022e": {
+      "name": null,
+      "args": "uint256,address,uint8,uint256,uint256,uint256,uint256,address,uint8,uint256,uint256,uint256,uint256,uint256,uint256,bool,uint256,uint256,uint256,uint256,bool",
+      "unpriv": "revert custom 0x85e28eb8"
+    },
+    "0x6abcbd36": {
+      "name": null,
+      "args": "",
+      "unpriv": "OwnableUnauthorizedAccount"
+    },
+    "0x6db79437": {
+      "name": "updateFees",
+      "args": "uint256,uint256",
+      "unpriv": "OwnableUnauthorizedAccount"
+    },
+    "0x715018a6": {
+      "name": "renounceOwnership",
+      "args": "",
+      "unpriv": "OwnableUnauthorizedAccount"
+    },
+    "0x73626108": {
+      "name": null,
+      "args": "",
+      "unpriv": "InvalidAuth"
+    },
+    "0x7a0bcd2b": {
+      "name": null,
+      "args": "uint256,uint256[],address",
+      "unpriv": "InvalidAmount"
+    },
+    "0x8b48b4de": {
+      "name": null,
+      "args": "address",
+      "unpriv": "OwnableUnauthorizedAccount"
+    },
+    "0x9520657f": {
+      "name": null,
+      "args": "bool",
+      "unpriv": "OwnableUnauthorizedAccount"
+    },
+    "0xa5bde596": {
+      "name": null,
+      "args": "uint256,address,uint8,uint256,uint256,uint256,uint256,address,uint8,uint256,uint256,uint256,uint256,uint256,uint256,bool,uint256,uint256,uint256,uint256,bool",
+      "unpriv": "OK"
+    },
+    "0xa742ff2c": {
+      "name": null,
+      "args": "address",
+      "unpriv": "OwnableUnauthorizedAccount"
+    },
+    "0xa8619732": {
+      "name": null,
+      "args": "address,bool,uint256",
+      "unpriv": "InvalidAuth"
+    },
+    "0xa9059cbb": {
+      "name": "transfer",
+      "args": "address,uint256",
+      "unpriv": "revert custom 0xec442f05"
+    },
+    "0xb387cb65": {
+      "name": null,
+      "args": "address,bool",
+      "unpriv": "OwnableUnauthorizedAccount"
+    },
+    "0xc1ea24f3": {
+      "name": null,
+      "args": "address,address,uint256,uint256,address,(uint256,uint256)[],uint256,address,bool",
+      "unpriv": "revert custom 0xa5ea1ca2"
+    },
+    "0xc692a51a": {
+      "name": null,
+      "args": "address",
+      "unpriv": "OwnableUnauthorizedAccount"
+    },
+    "0xcba0ae93": {
+      "name": "initialize",
+      "args": "uint256[],address",
+      "unpriv": "InvalidConfig"
+    },
+    "0xcbffa754": {
+      "name": null,
+      "args": "uint256",
+      "unpriv": "OwnableUnauthorizedAccount"
+    },
+    "0xe30bc40a": {
+      "name": null,
+      "args": "address,address,uint256,uint256,address,(uint256,uint256)[],uint256,address,bool",
+      "unpriv": "InvalidAuth"
+    },
+    "0xf2fde38b": {
+      "name": "transferOwnership",
+      "args": "address",
+      "unpriv": "OwnableUnauthorizedAccount"
+    }
+  },
+  "MultiHopRouter (current)": {
+    "0x3d5c936d": {
+      "name": null,
+      "args": "(uint256,uint256,uint256,uint256,address,uint256)",
+      "unpriv": "revert: execution reverted"
+    },
+    "0x3f7c4547": {
+      "name": null,
+      "args": "uint256",
+      "unpriv": "revert: execution reverted"
+    },
+    "0x553903b6": {
+      "name": null,
+      "args": "(address,uint256,uint256[],address,uint256)",
+      "unpriv": "revert custom 0x584a7938"
+    },
+    "0x5eeed917": {
+      "name": null,
+      "args": "address,address",
+      "unpriv": "OwnableUnauthorizedAccount"
+    },
+    "0x6bd68164": {
+      "name": null,
+      "args": "uint256",
+      "unpriv": "revert: execution reverted"
+    },
+    "0x715018a6": {
+      "name": "renounceOwnership",
+      "args": "",
+      "unpriv": "OwnableUnauthorizedAccount"
+    },
+    "0x7adbf973": {
+      "name": "setOracle",
+      "args": "address",
+      "unpriv": "OwnableUnauthorizedAccount"
+    },
+    "0x7cb7e610": {
+      "name": null,
+      "args": "uint256[],uint256[],(uint256,uint256,uint256,uint256,uint256,uint256)[]",
+      "unpriv": "revert custom 0x584a7938"
+    },
+    "0x806da666": {
+      "name": null,
+      "args": "address",
+      "unpriv": "revert: execution reverted"
+    },
+    "0x8aaf2a21": {
+      "name": "setIntentFee",
+      "args": "uint256",
+      "unpriv": "OwnableUnauthorizedAccount"
+    },
+    "0x8b4a6f23": {
+      "name": "setMaxHops",
+      "args": "uint8",
+      "unpriv": "OwnableUnauthorizedAccount"
+    },
+    "0x8ba49229": {
+      "name": null,
+      "args": "(uint256,uint256,uint256,uint256,address,uint256)",
+      "unpriv": "revert: execution reverted"
+    },
+    "0x948e286b": {
+      "name": null,
+      "args": "uint256[],uint256[],(uint256,uint256,uint256,uint256,uint256,uint256)[]",
+      "unpriv": "revert custom 0x584a7938"
+    },
+    "0xa265f1fd": {
+      "name": null,
+      "args": "uint256[],uint256[],(uint256,uint256,uint256,uint256,uint256,uint256)[]",
+      "unpriv": "revert custom 0x584a7938"
+    },
+    "0xa42dce80": {
+      "name": "setFeeCollector",
+      "args": "address",
+      "unpriv": "OwnableUnauthorizedAccount"
+    },
+    "0xa6a491ff": {
+      "name": null,
+      "args": "uint256",
+      "unpriv": "revert: execution reverted"
+    },
+    "0xb83fa01b": {
+      "name": null,
+      "args": "uint256[],uint256[],(uint256,uint256,uint256,uint256,uint256,uint256)[]",
+      "unpriv": "revert custom 0x584a7938"
+    },
+    "0xba53bc31": {
+      "name": null,
+      "args": "uint256",
+      "unpriv": "OwnableUnauthorizedAccount"
+    },
+    "0xbfdad62e": {
+      "name": null,
+      "args": "bool",
+      "unpriv": "OwnableUnauthorizedAccount"
+    },
+    "0xc8e3860b": {
+      "name": null,
+      "args": "address,bool",
+      "unpriv": "OwnableUnauthorizedAccount"
+    },
+    "0xcc2a8874": {
+      "name": null,
+      "args": "bool",
+      "unpriv": "OwnableUnauthorizedAccount"
+    },
+    "0xe3c4cab4": {
+      "name": null,
+      "args": "address",
+      "unpriv": "revert: execution reverted"
+    },
+    "0xf2fde38b": {
+      "name": "transferOwnership",
+      "args": "address",
+      "unpriv": "OwnableUnauthorizedAccount"
+    }
+  },
+  "PythLazerPriceOracle": {
+    "0x099a04e5": {
+      "name": "rescueETH",
+      "args": "address,uint256",
+      "unpriv": "OwnableUnauthorizedAccount"
+    },
+    "0x715018a6": {
+      "name": "renounceOwnership",
+      "args": "",
+      "unpriv": "OwnableUnauthorizedAccount"
+    },
+    "0xb2118a8d": {
+      "name": "rescueERC20",
+      "args": "address,address,uint256",
+      "unpriv": "OwnableUnauthorizedAccount"
+    },
+    "0xb5db2d78": {
+      "name": null,
+      "args": "bytes[],(address,uint256,uint256,uint256,uint256,uint256)[]",
+      "unpriv": "OK"
+    },
+    "0xbacf9946": {
+      "name": null,
+      "args": "address,bool",
+      "unpriv": "OwnableUnauthorizedAccount"
+    },
+    "0xe224aa00": {
+      "name": null,
+      "args": "address[],uint256[],uint256[]",
+      "unpriv": "OwnableUnauthorizedAccount"
+    },
+    "0xedb1e47a": {
+      "name": null,
+      "args": "address,uint256,uint256",
+      "unpriv": "OwnableUnauthorizedAccount"
+    },
+    "0xf2fde38b": {
+      "name": "transferOwnership",
+      "args": "address",
+      "unpriv": "OwnableUnauthorizedAccount"
+    },
+    "0xfdf2ed1e": {
+      "name": null,
+      "args": "address,uint32,uint256,uint256,uint256",
+      "unpriv": "OwnableUnauthorizedAccount"
+    }
+  }
+}

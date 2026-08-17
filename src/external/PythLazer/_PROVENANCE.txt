@@ -1,0 +1,4 @@
+Pyth Lazer (off-chain signed price verifier)
+Address: 0xbE065fB09D9893E3D8Df10AD7E73Ee153A438A64 (impl of proxy 0xACeA761c...) (Base 8453)
+Verified source fetched from Etherscan V2 / Blockscout.
+ContractName: PythLazer

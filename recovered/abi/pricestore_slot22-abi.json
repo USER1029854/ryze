@@ -1,0 +1,853 @@
+[
+  {
+    "type": "function",
+    "name": "Unresolved_05d23d2e",
+    "inputs": [
+      {
+        "name": "arg0",
+        "type": "address"
+      }
+    ],
+    "outputs": [
+      {
+        "name": "",
+        "type": "uint256"
+      }
+    ],
+    "stateMutability": "view"
+  },
+  {
+    "type": "function",
+    "name": "Unresolved_0ad19894",
+    "inputs": [
+      {
+        "name": "arg0",
+        "type": "address"
+      },
+      {
+        "name": "arg1",
+        "type": "uint256"
+      }
+    ],
+    "outputs": [],
+    "stateMutability": "payable"
+  },
+  {
+    "type": "function",
+    "name": "Unresolved_20d40ca0",
+    "inputs": [
+      {
+        "name": "arg0",
+        "type": "address"
+      },
+      {
+        "name": "arg1",
+        "type": "bool"
+      },
+      {
+        "name": "arg2",
+        "type": "uint256"
+      },
+      {
+        "name": "arg3",
+        "type": "uint256"
+      },
+      {
+        "name": "arg4",
+        "type": "uint256"
+      },
+      {
+        "name": "arg5",
+        "type": "uint256"
+      },
+      {
+        "name": "arg6",
+        "type": "uint256"
+      },
+      {
+        "name": "arg7",
+        "type": "uint256"
+      },
+      {
+        "name": "arg8",
+        "type": "uint256"
+      }
+    ],
+    "outputs": [],
+    "stateMutability": "pure"
+  },
+  {
+    "type": "function",
+    "name": "Unresolved_367d4e4d",
+    "inputs": [
+      {
+        "name": "arg0",
+        "type": "uint256"
+      },
+      {
+        "name": "arg1",
+        "type": "address"
+      },
+      {
+        "name": "arg2",
+        "type": "bool"
+      },
+      {
+        "name": "arg3",
+        "type": "uint256"
+      },
+      {
+        "name": "arg4",
+        "type": "uint256"
+      },
+      {
+        "name": "arg5",
+        "type": "uint256"
+      },
+      {
+        "name": "arg6",
+        "type": "uint256"
+      },
+      {
+        "name": "arg7",
+        "type": "address"
+      },
+      {
+        "name": "arg8",
+        "type": "bool"
+      },
+      {
+        "name": "arg9",
+        "type": "uint256"
+      },
+      {
+        "name": "arg10",
+        "type": "uint256"
+      },
+      {
+        "name": "arg11",
+        "type": "uint256"
+      },
+      {
+        "name": "arg12",
+        "type": "uint256"
+      },
+      {
+        "name": "arg13",
+        "type": "uint256"
+      },
+      {
+        "name": "arg14",
+        "type": "uint256"
+      },
+      {
+        "name": "arg15",
+        "type": "uint256"
+      },
+      {
+        "name": "arg16",
+        "type": "uint256"
+      },
+      {
+        "name": "arg17",
+        "type": "uint256"
+      },
+      {
+        "name": "arg18",
+        "type": "uint256"
+      },
+      {
+        "name": "arg19",
+        "type": "uint256"
+      },
+      {
+        "name": "arg20",
+        "type": "address"
+      },
+      {
+        "name": "arg21",
+        "type": "uint256"
+      },
+      {
+        "name": "arg22",
+        "type": "uint256"
+      },
+      {
+        "name": "arg23",
+        "type": "address"
+      },
+      {
+        "name": "arg24",
+        "type": "address"
+      },
+      {
+        "name": "arg25",
+        "type": "address"
+      },
+      {
+        "name": "arg26",
+        "type": "uint256"
+      }
+    ],
+    "outputs": [],
+    "stateMutability": "pure"
+  },
+  {
+    "type": "function",
+    "name": "Unresolved_3963f158",
+    "inputs": [
+      {
+        "name": "arg0",
+        "type": "address"
+      },
+      {
+        "name": "arg1",
+        "type": "bool"
+      },
+      {
+        "name": "arg2",
+        "type": "uint256"
+      },
+      {
+        "name": "arg3",
+        "type": "uint256"
+      },
+      {
+        "name": "arg4",
+        "type": "uint256"
+      },
+      {
+        "name": "arg5",
+        "type": "uint256"
+      },
+      {
+        "name": "arg6",
+        "type": "address"
+      },
+      {
+        "name": "arg7",
+        "type": "bool"
+      },
+      {
+        "name": "arg8",
+        "type": "uint256"
+      },
+      {
+        "name": "arg9",
+        "type": "uint256"
+      },
+      {
+        "name": "arg10",
+        "type": "uint256"
+      },
+      {
+        "name": "arg11",
+        "type": "uint256"
+      },
+      {
+        "name": "arg12",
+        "type": "address"
+      },
+      {
+        "name": "arg13",
+        "type": "bool"
+      },
+      {
+        "name": "arg14",
+        "type": "uint256"
+      },
+      {
+        "name": "arg15",
+        "type": "uint256"
+      },
+      {
+        "name": "arg16",
+        "type": "uint256"
+      },
+      {
+        "name": "arg17",
+        "type": "uint256"
+      },
+      {
+        "name": "arg18",
+        "type": "address"
+      },
+      {
+        "name": "arg19",
+        "type": "bool"
+      },
+      {
+        "name": "arg20",
+        "type": "uint256"
+      },
+      {
+        "name": "arg21",
+        "type": "uint256"
+      },
+      {
+        "name": "arg22",
+        "type": "uint256"
+      },
+      {
+        "name": "arg23",
+        "type": "uint256"
+      },
+      {
+        "name": "arg24",
+        "type": "uint256"
+      },
+      {
+        "name": "arg25",
+        "type": "uint256"
+      },
+      {
+        "name": "arg26",
+        "type": "uint256"
+      },
+      {
+        "name": "arg27",
+        "type": "uint256"
+      },
+      {
+        "name": "arg28",
+        "type": "uint256"
+      },
+      {
+        "name": "arg29",
+        "type": "uint256"
+      },
+      {
+        "name": "arg30",
+        "type": "uint256"
+      },
+      {
+        "name": "arg31",
+        "type": "uint256"
+      },
+      {
+        "name": "arg32",
+        "type": "uint256"
+      },
+      {
+        "name": "arg33",
+        "type": "address"
+      }
+    ],
+    "outputs": [
+      {
+        "name": "",
+        "type": "bool"
+      }
+    ],
+    "stateMutability": "payable"
+  },
+  {
+    "type": "function",
+    "name": "Unresolved_431db7f7",
+    "inputs": [
+      {
+        "name": "arg0",
+        "type": "address"
+      },
+      {
+        "name": "arg1",
+        "type": "bool"
+      },
+      {
+        "name": "arg2",
+        "type": "uint256"
+      },
+      {
+        "name": "arg3",
+        "type": "uint256"
+      },
+      {
+        "name": "arg4",
+        "type": "uint256"
+      },
+      {
+        "name": "arg5",
+        "type": "uint256"
+      },
+      {
+        "name": "arg6",
+        "type": "uint256"
+      },
+      {
+        "name": "arg7",
+        "type": "uint256"
+      },
+      {
+        "name": "arg8",
+        "type": "uint256"
+      }
+    ],
+    "outputs": [],
+    "stateMutability": "pure"
+  },
+  {
+    "type": "function",
+    "name": "Unresolved_578bd2b2",
+    "inputs": [
+      {
+        "name": "arg0",
+        "type": "address"
+      }
+    ],
+    "outputs": [
+      {
+        "name": "",
+        "type": "uint256"
+      }
+    ],
+    "stateMutability": "payable"
+  },
+  {
+    "type": "function",
+    "name": "Unresolved_7995aa0c",
+    "inputs": [
+      {
+        "name": "arg0",
+        "type": "address"
+      },
+      {
+        "name": "arg1",
+        "type": "bool"
+      },
+      {
+        "name": "arg2",
+        "type": "uint256"
+      },
+      {
+        "name": "arg3",
+        "type": "uint256"
+      },
+      {
+        "name": "arg4",
+        "type": "uint256"
+      },
+      {
+        "name": "arg5",
+        "type": "uint256"
+      },
+      {
+        "name": "arg6",
+        "type": "address"
+      },
+      {
+        "name": "arg7",
+        "type": "bool"
+      },
+      {
+        "name": "arg8",
+        "type": "uint256"
+      },
+      {
+        "name": "arg9",
+        "type": "uint256"
+      },
+      {
+        "name": "arg10",
+        "type": "uint256"
+      },
+      {
+        "name": "arg11",
+        "type": "uint256"
+      },
+      {
+        "name": "arg12",
+        "type": "uint256"
+      },
+      {
+        "name": "arg13",
+        "type": "uint256"
+      },
+      {
+        "name": "arg14",
+        "type": "uint256"
+      },
+      {
+        "name": "arg15",
+        "type": "uint256"
+      },
+      {
+        "name": "arg16",
+        "type": "uint256"
+      },
+      {
+        "name": "arg17",
+        "type": "uint256"
+      },
+      {
+        "name": "arg18",
+        "type": "uint256"
+      },
+      {
+        "name": "arg19",
+        "type": "uint256"
+      },
+      {
+        "name": "arg20",
+        "type": "uint256"
+      },
+      {
+        "name": "arg21",
+        "type": "address"
+      },
+      {
+        "name": "arg22",
+        "type": "address"
+      },
+      {
+        "name": "arg23",
+        "type": "address"
+      },
+      {
+        "name": "arg24",
+        "type": "address"
+      },
+      {
+        "name": "arg25",
+        "type": "uint256"
+      }
+    ],
+    "outputs": [],
+    "stateMutability": "pure"
+  },
+  {
+    "type": "function",
+    "name": "Unresolved_d3739166",
+    "inputs": [
+      {
+        "name": "arg0",
+        "type": "address"
+      },
+      {
+        "name": "arg1",
+        "type": "bool"
+      },
+      {
+        "name": "arg2",
+        "type": "uint256"
+      },
+      {
+        "name": "arg3",
+        "type": "uint256"
+      },
+      {
+        "name": "arg4",
+        "type": "uint256"
+      },
+      {
+        "name": "arg5",
+        "type": "uint256"
+      },
+      {
+        "name": "arg6",
+        "type": "address"
+      },
+      {
+        "name": "arg7",
+        "type": "bool"
+      },
+      {
+        "name": "arg8",
+        "type": "uint256"
+      },
+      {
+        "name": "arg9",
+        "type": "uint256"
+      },
+      {
+        "name": "arg10",
+        "type": "uint256"
+      },
+      {
+        "name": "arg11",
+        "type": "uint256"
+      },
+      {
+        "name": "arg12",
+        "type": "uint256"
+      },
+      {
+        "name": "arg13",
+        "type": "uint256"
+      },
+      {
+        "name": "arg14",
+        "type": "uint256"
+      },
+      {
+        "name": "arg15",
+        "type": "uint256"
+      },
+      {
+        "name": "arg16",
+        "type": "uint256"
+      },
+      {
+        "name": "arg17",
+        "type": "uint256"
+      },
+      {
+        "name": "arg18",
+        "type": "uint256"
+      },
+      {
+        "name": "arg19",
+        "type": "uint256"
+      },
+      {
+        "name": "arg20",
+        "type": "uint256"
+      },
+      {
+        "name": "arg21",
+        "type": "address"
+      },
+      {
+        "name": "arg22",
+        "type": "address"
+      },
+      {
+        "name": "arg23",
+        "type": "address"
+      },
+      {
+        "name": "arg24",
+        "type": "address"
+      },
+      {
+        "name": "arg25",
+        "type": "uint256"
+      }
+    ],
+    "outputs": [],
+    "stateMutability": "pure"
+  },
+  {
+    "type": "function",
+    "name": "authorizedPools",
+    "inputs": [
+      {
+        "name": "arg0",
+        "type": "address"
+      }
+    ],
+    "outputs": [
+      {
+        "name": "",
+        "type": "bool"
+      }
+    ],
+    "stateMutability": "view"
+  },
+  {
+    "type": "function",
+    "name": "deregisterPool",
+    "inputs": [
+      {
+        "name": "arg0",
+        "type": "address"
+      }
+    ],
+    "outputs": [
+      {
+        "name": "",
+        "type": "uint256"
+      }
+    ],
+    "stateMutability": "payable"
+  },
+  {
+    "type": "function",
+    "name": "initialize",
+    "inputs": [
+      {
+        "name": "arg0",
+        "type": "address"
+      },
+      {
+        "name": "arg1",
+        "type": "address"
+      }
+    ],
+    "outputs": [
+      {
+        "name": "",
+        "type": "uint256"
+      }
+    ],
+    "stateMutability": "payable"
+  },
+  {
+    "type": "function",
+    "name": "owner",
+    "inputs": [],
+    "outputs": [
+      {
+        "name": "",
+        "type": "address"
+      }
+    ],
+    "stateMutability": "view"
+  },
+  {
+    "type": "function",
+    "name": "poolRegistrar",
+    "inputs": [],
+    "outputs": [
+      {
+        "name": "",
+        "type": "address"
+      }
+    ],
+    "stateMutability": "view"
+  },
+  {
+    "type": "function",
+    "name": "registerPool",
+    "inputs": [
+      {
+        "name": "arg0",
+        "type": "address"
+      }
+    ],
+    "outputs": [
+      {
+        "name": "",
+        "type": "uint256"
+      }
+    ],
+    "stateMutability": "payable"
+  },
+  {
+    "type": "function",
+    "name": "renounceOwnership",
+    "inputs": [],
+    "outputs": [
+      {
+        "name": "",
+        "type": "uint256"
+      }
+    ],
+    "stateMutability": "payable"
+  },
+  {
+    "type": "function",
+    "name": "transferOwnership",
+    "inputs": [
+      {
+        "name": "arg0",
+        "type": "address"
+      }
+    ],
+    "outputs": [
+      {
+        "name": "",
+        "type": "uint256"
+      }
+    ],
+    "stateMutability": "payable"
+  },
+  {
+    "type": "event",
+    "name": "Event_2fb5554c7333a3b7a17bf178e5c0128be5b2f980e57910fd5c4caef54f3d8357",
+    "inputs": [],
+    "anonymous": false
+  },
+  {
+    "type": "event",
+    "name": "Initialized",
+    "inputs": [
+      {
+        "name": "arg0",
+        "type": "uint64",
+        "indexed": false
+      }
+    ],
+    "anonymous": false
+  },
+  {
+    "type": "event",
+    "name": "OwnershipTransferred",
+    "inputs": [
+      {
+        "name": "arg0",
+        "type": "address",
+        "indexed": false
+      },
+      {
+        "name": "arg1",
+        "type": "address",
+        "indexed": false
+      }
+    ],
+    "anonymous": false
+  },
+  {
+    "type": "event",
+    "name": "PoolDeregistered",
+    "inputs": [
+      {
+        "name": "arg0",
+        "type": "address",
+        "indexed": false
+      }
+    ],
+    "anonymous": false
+  },
+  {
+    "type": "event",
+    "name": "PoolRegistered",
+    "inputs": [
+      {
+        "name": "arg0",
+        "type": "address",
+        "indexed": false
+      },
+      {
+        "name": "arg1",
+        "type": "address",
+        "indexed": false
+      }
+    ],
+    "anonymous": false
+  },
+  {
+    "type": "error",
+    "name": "CustomError_00000000000000000000000000000000000000000000000000000000949b30c2",
+    "inputs": []
+  },
+  {
+    "type": "error",
+    "name": "InvalidInitialization",
+    "inputs": []
+  },
+  {
+    "type": "error",
+    "name": "InvalidPoolAddress",
+    "inputs": []
+  },
+  {
+    "type": "error",
+    "name": "OwnableInvalidOwner",
+    "inputs": [
+      {
+        "name": "arg0",
+        "type": "address"
+      }
+    ]
+  },
+  {
+    "type": "error",
+    "name": "OwnableUnauthorizedAccount",
+    "inputs": [
+      {
+        "name": "arg0",
+        "type": "address"
+      }
+    ]
+  }
+]

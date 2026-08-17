@@ -1,0 +1,20 @@
+{
+  "pool_0x40F3": "0x40F3DAaE59BfE03f9Fb019Bb089Bb0C381DE27Cf",
+  "pool_sibling_0x22f9": "0x22f902cEfcF8b0bEc6489Cb8ac11FdDa9B2aF125",
+  "factory_0xdf97": "0xdf97b25a935eb72378e0c2d4dc15955ece612b49",
+  "creator_0xCa9a": "0xCa9a66Ab8E6cf6CBfc60dE98b3E2588fa1B713C3",
+  "router_current_0x8e20": "0x8e20A1534a204DE569E9d62D410c19795b81DF70",
+  "router_old_0xCA8A": "0xCA8A097f627ef41Be12EbF7433F5B6b8A114D77b",
+  "router_oracle_0x379d": "0x379dDf0B33aEf387426Bb9d30990A6c8CE3479F2",
+  "oraclemgr_slot20_0xf3E9": "0xf3E9deFa5Be4014bDc1E9FEa5BcaCabcb74E5b6A",
+  "oraclemgr_createarg_0xae9f": "0xae9fe22cad4f3d9012d38c69a22675e0e4ed9757",
+  "pricestore_slot22_0x4548": "0x4548b52aac9E6b7702024e253046eBf1fa683994",
+  "pricestore_slot23_0x3960": "0x396050EE087457bF0BBb096309163d3e0554ED83",
+  "registry_0x5523": "0x552338adae47906FBE6DB76Bc8CC776958EF5621",
+  "registry_early_0x4194": "0x419469e6Ee21C4497cb3FFE0B8C4885CF0639ED1",
+  "shared_slot21_0x3006": "0x3006c3D7AA06D8702e5Bd14c0926262051297D6e",
+  "poollib_delegatecall_0xa8d7": "0xa8d7fa8dc3f026f1214919c3edf439718eae3919",
+  "pricestorelib_delegatecall_0x9d68": "0x9d687bb79caa27c7dd72d23cc546c0038bec6247",
+  "staking_0x5C6f": "0x5C6fBb8551E632dFA07DF3FcD98d1f3AA4F11252",
+  "helper_getPoolInfo_0xD4b5": "0xD4b5DD638d09aB7b6Eb4Ec3490F02A96d0DD4100"
+}

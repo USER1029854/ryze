@@ -1,0 +1,62 @@
+{
+  "setRouter? 1b76262a(addr,bool)": {
+    "UNPRIV": "OwnableUnauthorizedAccount",
+    "OWNER": "OK"
+  },
+  "setRouter? b387cb65(addr,bool)": {
+    "UNPRIV": "OwnableUnauthorizedAccount",
+    "OWNER": "OK"
+  },
+  "a8619732(addr,bool,uint)": {
+    "UNPRIV": "InvalidAuth",
+    "OWNER": "InvalidAuth"
+  },
+  "8b48b4de(addr)": {
+    "UNPRIV": "OwnableUnauthorizedAccount",
+    "OWNER": "OK"
+  },
+  "a742ff2c(addr)": {
+    "UNPRIV": "OwnableUnauthorizedAccount",
+    "OWNER": "OK"
+  },
+  "9520657f(bool)": {
+    "UNPRIV": "OwnableUnauthorizedAccount",
+    "OWNER": "OK"
+  },
+  "cbffa754(uint)": {
+    "UNPRIV": "OwnableUnauthorizedAccount",
+    "OWNER": "OK"
+  },
+  "c692a51a(addr)": {
+    "UNPRIV": "OwnableUnauthorizedAccount",
+    "OWNER": "OK"
+  },
+  "updateFees(uint,uint)": {
+    "UNPRIV": "OwnableUnauthorizedAccount",
+    "OWNER": "OK"
+  },
+  "burnLPTokens(uint)": {
+    "UNPRIV": "InvalidAuth",
+    "OWNER": "InvalidAuth"
+  },
+  "withdraw 7a0bcd2b(uint,uint,addr)": {
+    "UNPRIV": "revert: execution reverted",
+    "OWNER": "revert: execution reverted"
+  },
+  "initialMint 181f444e(uint,uint,addr,uint)": {
+    "UNPRIV": "revert: execution reverted",
+    "OWNER": "revert: execution reverted"
+  },
+  "swap 327d4ca5(addr,uint,uint,addr,arr,addr)": {
+    "UNPRIV": "InvalidAuth",
+    "OWNER": "InvalidAuth"
+  },
+  "0ada9e86(...)": {
+    "UNPRIV": "revert: execution reverted",
+    "OWNER": "revert: execution reverted"
+  },
+  "25454dc7(addr,addr,uint)": {
+    "UNPRIV": "InvalidAuth",
+    "OWNER": "InvalidAuth"
+  }
+}

@@ -1,0 +1,4 @@
+MetaMask Delegation Framework — owner EOA's smart-account code
+Address: 0x63c0c19a282a1B52b07dD5a65b58948A07DAE32B (7702 delegate of owner EOA 0x0a2c) (Base 8453)
+Verified source fetched from Etherscan V2 / Blockscout.
+ContractName: EIP7702StatelessDeleGator

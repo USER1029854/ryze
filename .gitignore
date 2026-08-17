@@ -1,0 +1,4 @@
+# Working directory — all contents are reproduced (with provenance) under src/, recovered/, state/
+scratchpad/
+__pycache__/
+*.pyc

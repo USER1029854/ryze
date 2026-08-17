@@ -1,0 +1,51 @@
+{
+  "pool_reserves": {
+    "USDC": 195967.089313,
+    "cbBTC": 2.56115255
+  },
+  "pool_LP_totalSupply": 2.0900252261416434,
+  "pool_params_raw": [
+    50000000000000,
+    50000000000000,
+    1,
+    50000000000000000,
+    150000000000000000,
+    50000000000000,
+    50000000000000
+  ],
+  "pool_addresses": {
+    "owner": "0x0A2C3a5b964658EAC71819778A9429F1dd3071C2",
+    "treasury": "0x02210CF173bbce41c6f4cBa5179FB26226099790",
+    "protocolAddress": "0xd7C006d0bD046e22527319F9a0011a346D3e86f3",
+    "distributionAddress": "0x31D3a0021dB0D91f93f5EB7cFEf47D82D5D1Cb7d",
+    "poolFactory": "0xdf97B25A935EB72378e0C2D4DC15955ecE612b49",
+    "slot20_oracleMgr": "0xf3E9deFa5Be4014bDc1E9FEa5BcaCabcb74E5b6A",
+    "slot21_shared": "0x3006c3D7AA06D8702e5Bd14c0926262051297D6e",
+    "slot22_pricestore": "0x4548b52aac9E6b7702024e253046eBf1fa683994",
+    "slot23_pricestore": "0x396050EE087457bF0BBb096309163d3e0554ED83"
+  },
+  "authorized_routers": {
+    "0x8e20A1534a204DE569E9d62D410c19795b81DF70": true,
+    "0xCA8A097f627ef41Be12EbF7433F5B6b8A114D77b": false
+  },
+  "oracle_trusted_signers": {
+    "0xfe2BB86af53b06e64aad568fb860A825212A32c9": true,
+    "0xf813EF840D3B11e052bd8DbF6ca40689D1f4F86f": true,
+    "0x0931A32de4E812C0e70c64f2e742741D152c1b43": true,
+    "0x408c0495D8DF3a6FC06ecD353180eEe5819f7174": true
+  },
+  "oracle_owner": "0x0A2C3a5b964658EAC71819778A9429F1dd3071C2",
+  "oracle_pythLazer": "0xACeA761c27A909d4D3895128EBe6370FDE2dF481",
+  "staking": {
+    "pool": "0x40F3DAaE59BfE03f9Fb019Bb089Bb0C381DE27Cf",
+    "router": "0x8e20A1534a204DE569E9d62D410c19795b81DF70",
+    "totalStaked": 2.090025226141642,
+    "LP_held": 2.090025226141642
+  },
+  "factory": {
+    "owner": "0x0A2C3a5b964658EAC71819778A9429F1dd3071C2",
+    "poolCreator": "0xCa9a66Ab8E6cf6CBfc60dE98b3E2588fa1B713C3",
+    "protocolAddress": "0xd7C006d0bD046e22527319F9a0011a346D3e86f3",
+    "poolCount": 2
+  }
+}

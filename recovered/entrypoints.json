@@ -1,0 +1,2906 @@
+{
+  "RyzePool (TARGET)": {
+    "addr": "0x40F3DAaE59BfE03f9Fb019Bb089Bb0C381DE27Cf",
+    "nfuncs": 62,
+    "funcs": [
+      {
+        "sel": "0x032e6d01",
+        "name": null,
+        "args": "uint256,uint256,uint256,uint256",
+        "mut": "nonpayable"
+      },
+      {
+        "sel": "0x0676c1b7",
+        "name": "protocolAddress",
+        "args": "",
+        "mut": "view"
+      },
+      {
+        "sel": "0x06fdde03",
+        "name": "name",
+        "args": "",
+        "mut": "view"
+      },
+      {
+        "sel": "0x095ea7b3",
+        "name": "approve",
+        "args": "address,uint256",
+        "mut": "nonpayable"
+      },
+      {
+        "sel": "0x0a0a4189",
+        "name": "burnLPTokens",
+        "args": "uint256",
+        "mut": "nonpayable"
+      },
+      {
+        "sel": "0x0ada9e86",
+        "name": null,
+        "args": "uint256,uint256,bool,uint256,uint256,uint256,uint256",
+        "mut": "nonpayable"
+      },
+      {
+        "sel": "0x0b76aebe",
+        "name": "upgradeProposal",
+        "args": "",
+        "mut": "view"
+      },
+      {
+        "sel": "0x17832567",
+        "name": null,
+        "args": "",
+        "mut": "view"
+      },
+      {
+        "sel": "0x18160ddd",
+        "name": "totalSupply",
+        "args": "",
+        "mut": "view"
+      },
+      {
+        "sel": "0x181f444e",
+        "name": null,
+        "args": "uint256[],uint256,address,(uint256,uint256)[]",
+        "mut": "nonpayable"
+      },
+      {
+        "sel": "0x1b76262a",
+        "name": null,
+        "args": "address,bool",
+        "mut": "nonpayable"
+      },
+      {
+        "sel": "0x1f3af16b",
+        "name": null,
+        "args": "uint256",
+        "mut": "view"
+      },
+      {
+        "sel": "0x20786fd0",
+        "name": null,
+        "args": "",
+        "mut": "view"
+      },
+      {
+        "sel": "0x21693af5",
+        "name": null,
+        "args": "",
+        "mut": "view"
+      },
+      {
+        "sel": "0x23b872dd",
+        "name": "transferFrom",
+        "args": "address,address,uint256",
+        "mut": "nonpayable"
+      },
+      {
+        "sel": "0x25454dc7",
+        "name": null,
+        "args": "address,address,uint256",
+        "mut": "nonpayable"
+      },
+      {
+        "sel": "0x2ecc062d",
+        "name": null,
+        "args": "uint256",
+        "mut": "view"
+      },
+      {
+        "sel": "0x313ce567",
+        "name": "decimals",
+        "args": "",
+        "mut": "view"
+      },
+      {
+        "sel": "0x31611e3d",
+        "name": null,
+        "args": "",
+        "mut": "view"
+      },
+      {
+        "sel": "0x327d4ca5",
+        "name": null,
+        "args": "address,uint256,uint256,address,(uint256,uint256)[],address",
+        "mut": "nonpayable"
+      },
+      {
+        "sel": "0x334c1439",
+        "name": "updateAddresses",
+        "args": "address,address,address",
+        "mut": "nonpayable"
+      },
+      {
+        "sel": "0x37fb7e21",
+        "name": "distributionAddress",
+        "args": "",
+        "mut": "view"
+      },
+      {
+        "sel": "0x4219dc40",
+        "name": "poolFactory",
+        "args": "",
+        "mut": "view"
+      },
+      {
+        "sel": "0x427f91a6",
+        "name": "tokenIndex",
+        "args": "address",
+        "mut": "view"
+      },
+      {
+        "sel": "0x4c2596be",
+        "name": null,
+        "args": "",
+        "mut": "view"
+      },
+      {
+        "sel": "0x61d027b3",
+        "name": "treasury",
+        "args": "",
+        "mut": "view"
+      },
+      {
+        "sel": "0x6700022e",
+        "name": null,
+        "args": "uint256,address,uint8,uint256,uint256,uint256,uint256,address,uint8,uint256,uint256,uint256,uint256,uint256,uint256,bool,uint256,uint256,uint256,uint256,bool",
+        "mut": "nonpayable"
+      },
+      {
+        "sel": "0x6abcbd36",
+        "name": null,
+        "args": "",
+        "mut": "nonpayable"
+      },
+      {
+        "sel": "0x6db79437",
+        "name": "updateFees",
+        "args": "uint256,uint256",
+        "mut": "nonpayable"
+      },
+      {
+        "sel": "0x70a08231",
+        "name": "balanceOf",
+        "args": "address",
+        "mut": "view"
+      },
+      {
+        "sel": "0x715018a6",
+        "name": "renounceOwnership",
+        "args": "",
+        "mut": "nonpayable"
+      },
+      {
+        "sel": "0x73626108",
+        "name": null,
+        "args": "",
+        "mut": "nonpayable"
+      },
+      {
+        "sel": "0x7a0bcd2b",
+        "name": null,
+        "args": "uint256,uint256[],address",
+        "mut": "nonpayable"
+      },
+      {
+        "sel": "0x7a2f2eef",
+        "name": null,
+        "args": "",
+        "mut": "view"
+      },
+      {
+        "sel": "0x8b48b4de",
+        "name": null,
+        "args": "address",
+        "mut": "nonpayable"
+      },
+      {
+        "sel": "0x8da5cb5b",
+        "name": "owner",
+        "args": "",
+        "mut": "view"
+      },
+      {
+        "sel": "0x8dc4e472",
+        "name": null,
+        "args": "",
+        "mut": "view"
+      },
+      {
+        "sel": "0x94e3b8e3",
+        "name": null,
+        "args": "address",
+        "mut": "view"
+      },
+      {
+        "sel": "0x9520657f",
+        "name": null,
+        "args": "bool",
+        "mut": "nonpayable"
+      },
+      {
+        "sel": "0x95d89b41",
+        "name": "symbol",
+        "args": "",
+        "mut": "view"
+      },
+      {
+        "sel": "0x9c7d90e1",
+        "name": null,
+        "args": "",
+        "mut": "view"
+      },
+      {
+        "sel": "0x9f68d249",
+        "name": null,
+        "args": "",
+        "mut": "view"
+      },
+      {
+        "sel": "0xa5bde596",
+        "name": null,
+        "args": "uint256,address,uint8,uint256,uint256,uint256,uint256,address,uint8,uint256,uint256,uint256,uint256,uint256,uint256,bool,uint256,uint256,uint256,uint256,bool",
+        "mut": "nonpayable"
+      },
+      {
+        "sel": "0xa742ff2c",
+        "name": null,
+        "args": "address",
+        "mut": "nonpayable"
+      },
+      {
+        "sel": "0xa8619732",
+        "name": null,
+        "args": "address,bool,uint256",
+        "mut": "nonpayable"
+      },
+      {
+        "sel": "0xa89d490c",
+        "name": "getAssetsLength",
+        "args": "",
+        "mut": "view"
+      },
+      {
+        "sel": "0xa9059cbb",
+        "name": "transfer",
+        "args": "address,uint256",
+        "mut": "nonpayable"
+      },
+      {
+        "sel": "0xb387cb65",
+        "name": null,
+        "args": "address,bool",
+        "mut": "nonpayable"
+      },
+      {
+        "sel": "0xc1ea24f3",
+        "name": null,
+        "args": "address,address,uint256,uint256,address,(uint256,uint256)[],uint256,address,bool",
+        "mut": "nonpayable"
+      },
+      {
+        "sel": "0xc581dedd",
+        "name": null,
+        "args": "",
+        "mut": "view"
+      },
+      {
+        "sel": "0xc692a51a",
+        "name": null,
+        "args": "address",
+        "mut": "nonpayable"
+      },
+      {
+        "sel": "0xcba0ae93",
+        "name": "initialize",
+        "args": "uint256[],address",
+        "mut": "nonpayable"
+      },
+      {
+        "sel": "0xcbffa754",
+        "name": null,
+        "args": "uint256",
+        "mut": "nonpayable"
+      },
+      {
+        "sel": "0xcf35bdd0",
+        "name": "assets",
+        "args": "uint256",
+        "mut": "view"
+      },
+      {
+        "sel": "0xcff0ab96",
+        "name": "params",
+        "args": "",
+        "mut": "view"
+      },
+      {
+        "sel": "0xd613cc26",
+        "name": null,
+        "args": "",
+        "mut": "view"
+      },
+      {
+        "sel": "0xdd62ed3e",
+        "name": "allowance",
+        "args": "address,address",
+        "mut": "view"
+      },
+      {
+        "sel": "0xe1643f55",
+        "name": null,
+        "args": "",
+        "mut": "view"
+      },
+      {
+        "sel": "0xe30bc40a",
+        "name": null,
+        "args": "address,address,uint256,uint256,address,(uint256,uint256)[],uint256,address,bool",
+        "mut": "nonpayable"
+      },
+      {
+        "sel": "0xea6b3bbb",
+        "name": null,
+        "args": "",
+        "mut": "view"
+      },
+      {
+        "sel": "0xedec0530",
+        "name": "isAuthorizedRouter",
+        "args": "address",
+        "mut": "view"
+      },
+      {
+        "sel": "0xf2fde38b",
+        "name": "transferOwnership",
+        "args": "address",
+        "mut": "nonpayable"
+      }
+    ]
+  },
+  "PoolFactory": {
+    "addr": "0xdf97b25a935eb72378e0c2d4dc15955ece612b49",
+    "nfuncs": 51,
+    "funcs": [
+      {
+        "sel": "0x0676c1b7",
+        "name": "protocolAddress",
+        "args": "",
+        "mut": "view"
+      },
+      {
+        "sel": "0x158b88ad",
+        "name": null,
+        "args": "",
+        "mut": "view"
+      },
+      {
+        "sel": "0x166d10cc",
+        "name": null,
+        "args": "",
+        "mut": "view"
+      },
+      {
+        "sel": "0x1c3913fc",
+        "name": null,
+        "args": "address",
+        "mut": "view"
+      },
+      {
+        "sel": "0x1da730a6",
+        "name": "removePoolCreator",
+        "args": "address",
+        "mut": "nonpayable"
+      },
+      {
+        "sel": "0x20786fd0",
+        "name": null,
+        "args": "",
+        "mut": "view"
+      },
+      {
+        "sel": "0x20a2de27",
+        "name": null,
+        "args": "address",
+        "mut": "view"
+      },
+      {
+        "sel": "0x2ad37089",
+        "name": null,
+        "args": "uint256",
+        "mut": "view"
+      },
+      {
+        "sel": "0x2c9115c7",
+        "name": "quoteTokens",
+        "args": "uint256",
+        "mut": "view"
+      },
+      {
+        "sel": "0x2d2ca5dc",
+        "name": null,
+        "args": "",
+        "mut": "view"
+      },
+      {
+        "sel": "0x3808ee41",
+        "name": null,
+        "args": "address",
+        "mut": "nonpayable"
+      },
+      {
+        "sel": "0x3e805f0b",
+        "name": null,
+        "args": "uint256",
+        "mut": "view"
+      },
+      {
+        "sel": "0x57581511",
+        "name": "addQuoteToken",
+        "args": "address",
+        "mut": "nonpayable"
+      },
+      {
+        "sel": "0x5b16ebb7",
+        "name": "isPool",
+        "args": "address",
+        "mut": "view"
+      },
+      {
+        "sel": "0x5b4426dc",
+        "name": null,
+        "args": "address,bool",
+        "mut": "nonpayable"
+      },
+      {
+        "sel": "0x5c24cf50",
+        "name": null,
+        "args": "address",
+        "mut": "view"
+      },
+      {
+        "sel": "0x6a146024",
+        "name": "WAD",
+        "args": "",
+        "mut": "view"
+      },
+      {
+        "sel": "0x6d86b478",
+        "name": "getQuoteTokens",
+        "args": "",
+        "mut": "view"
+      },
+      {
+        "sel": "0x703d13e1",
+        "name": null,
+        "args": "",
+        "mut": "view"
+      },
+      {
+        "sel": "0x70f2f216",
+        "name": null,
+        "args": "bytes,bytes,address,(address,uint256)[],uint256",
+        "mut": "view"
+      },
+      {
+        "sel": "0x715018a6",
+        "name": "renounceOwnership",
+        "args": "",
+        "mut": "nonpayable"
+      },
+      {
+        "sel": "0x71da6753",
+        "name": null,
+        "args": "address",
+        "mut": "view"
+      },
+      {
+        "sel": "0x79ba5097",
+        "name": "acceptOwnership",
+        "args": "",
+        "mut": "nonpayable"
+      },
+      {
+        "sel": "0x7d7d8dab",
+        "name": null,
+        "args": "",
+        "mut": "view"
+      },
+      {
+        "sel": "0x8271017d",
+        "name": null,
+        "args": "",
+        "mut": "view"
+      },
+      {
+        "sel": "0x8c2d741c",
+        "name": "addPoolCreator",
+        "args": "address",
+        "mut": "nonpayable"
+      },
+      {
+        "sel": "0x8c979c1b",
+        "name": "getTreasuryInventoryCount",
+        "args": "",
+        "mut": "view"
+      },
+      {
+        "sel": "0x8d758520",
+        "name": null,
+        "args": "address",
+        "mut": "view"
+      },
+      {
+        "sel": "0x8da5cb5b",
+        "name": "owner",
+        "args": "",
+        "mut": "view"
+      },
+      {
+        "sel": "0x8eec5d70",
+        "name": "getPoolCount",
+        "args": "",
+        "mut": "view"
+      },
+      {
+        "sel": "0x9a3a0939",
+        "name": null,
+        "args": "uint256",
+        "mut": "view"
+      },
+      {
+        "sel": "0x9a93917c",
+        "name": "getIsPool",
+        "args": "address",
+        "mut": "view"
+      },
+      {
+        "sel": "0x9a94775d",
+        "name": "isPoolCreator",
+        "args": "address",
+        "mut": "view"
+      },
+      {
+        "sel": "0xa47bd76d",
+        "name": null,
+        "args": "uint256[]",
+        "mut": "nonpayable"
+      },
+      {
+        "sel": "0xac4afa38",
+        "name": "pools",
+        "args": "uint256",
+        "mut": "view"
+      },
+      {
+        "sel": "0xae1d3ed8",
+        "name": null,
+        "args": "address[]",
+        "mut": "nonpayable"
+      },
+      {
+        "sel": "0xaf35653f",
+        "name": null,
+        "args": "uint256,uint256,bool,uint256,uint256,uint256,uint256",
+        "mut": "nonpayable"
+      },
+      {
+        "sel": "0xc6786f86",
+        "name": null,
+        "args": "address",
+        "mut": "view"
+      },
+      {
+        "sel": "0xc6c1decd",
+        "name": "poolCreator",
+        "args": "",
+        "mut": "view"
+      },
+      {
+        "sel": "0xc8c2c29a",
+        "name": "isQuoteToken",
+        "args": "address",
+        "mut": "view"
+      },
+      {
+        "sel": "0xc9f6b527",
+        "name": "removeQuoteToken",
+        "args": "address",
+        "mut": "nonpayable"
+      },
+      {
+        "sel": "0xd0c3e675",
+        "name": null,
+        "args": "address,address",
+        "mut": "view"
+      },
+      {
+        "sel": "0xd141284a",
+        "name": null,
+        "args": "uint256",
+        "mut": "view"
+      },
+      {
+        "sel": "0xd5ed6e95",
+        "name": "authorizedFeeders",
+        "args": "address",
+        "mut": "view"
+      },
+      {
+        "sel": "0xd613cc26",
+        "name": null,
+        "args": "",
+        "mut": "view"
+      },
+      {
+        "sel": "0xd88ff1f4",
+        "name": "getAllPools",
+        "args": "",
+        "mut": "view"
+      },
+      {
+        "sel": "0xe27e8482",
+        "name": null,
+        "args": "address",
+        "mut": "nonpayable"
+      },
+      {
+        "sel": "0xe30c3978",
+        "name": "pendingOwner",
+        "args": "",
+        "mut": "view"
+      },
+      {
+        "sel": "0xe9b2375b",
+        "name": null,
+        "args": "address[]",
+        "mut": "nonpayable"
+      },
+      {
+        "sel": "0xe9d1b19c",
+        "name": null,
+        "args": "uint256",
+        "mut": "view"
+      },
+      {
+        "sel": "0xf2fde38b",
+        "name": "transferOwnership",
+        "args": "address",
+        "mut": "nonpayable"
+      }
+    ]
+  },
+  "PoolDeployer": {
+    "addr": "0xCa9a66Ab8E6cf6CBfc60dE98b3E2588fa1B713C3",
+    "nfuncs": 1,
+    "funcs": [
+      {
+        "sel": "0x5d726ca4",
+        "name": null,
+        "args": "bytes,bytes,address,address,address,(address,uint256)[],uint256,uint256,bool,uint256,uint256,uint256,uint256,address,address,address,address,address",
+        "mut": "nonpayable"
+      }
+    ]
+  },
+  "MultiHopRouter (current)": {
+    "addr": "0x8e20A1534a204DE569E9d62D410c19795b81DF70",
+    "nfuncs": 42,
+    "funcs": [
+      {
+        "sel": "0x10088577",
+        "name": null,
+        "args": "",
+        "mut": "view"
+      },
+      {
+        "sel": "0x10b7f7b8",
+        "name": null,
+        "args": "",
+        "mut": "view"
+      },
+      {
+        "sel": "0x1541105d",
+        "name": null,
+        "args": "address",
+        "mut": "view"
+      },
+      {
+        "sel": "0x1c9020db",
+        "name": null,
+        "args": "uint256",
+        "mut": "view"
+      },
+      {
+        "sel": "0x1f0f4037",
+        "name": null,
+        "args": "address",
+        "mut": "view"
+      },
+      {
+        "sel": "0x3d5c936d",
+        "name": null,
+        "args": "(uint256,uint256,uint256,uint256,address,uint256)",
+        "mut": "payable"
+      },
+      {
+        "sel": "0x3f7c4547",
+        "name": null,
+        "args": "uint256",
+        "mut": "nonpayable"
+      },
+      {
+        "sel": "0x3f888cbb",
+        "name": "maxHops",
+        "args": "",
+        "mut": "view"
+      },
+      {
+        "sel": "0x553903b6",
+        "name": null,
+        "args": "(address,uint256,uint256[],address,uint256)",
+        "mut": "nonpayable"
+      },
+      {
+        "sel": "0x5993f716",
+        "name": "swapNonces",
+        "args": "address",
+        "mut": "view"
+      },
+      {
+        "sel": "0x5eeed917",
+        "name": null,
+        "args": "address,address",
+        "mut": "nonpayable"
+      },
+      {
+        "sel": "0x65fcc13b",
+        "name": null,
+        "args": "(uint256,uint256,uint256)[]",
+        "mut": "view"
+      },
+      {
+        "sel": "0x6bd68164",
+        "name": null,
+        "args": "uint256",
+        "mut": "nonpayable"
+      },
+      {
+        "sel": "0x70fb0430",
+        "name": "joinNonces",
+        "args": "address",
+        "mut": "view"
+      },
+      {
+        "sel": "0x715018a6",
+        "name": "renounceOwnership",
+        "args": "",
+        "mut": "nonpayable"
+      },
+      {
+        "sel": "0x736f41a2",
+        "name": null,
+        "args": "",
+        "mut": "view"
+      },
+      {
+        "sel": "0x7adbf973",
+        "name": "setOracle",
+        "args": "address",
+        "mut": "nonpayable"
+      },
+      {
+        "sel": "0x7cb7e610",
+        "name": null,
+        "args": "uint256[],uint256[],(uint256,uint256,uint256,uint256,uint256,uint256)[]",
+        "mut": "payable"
+      },
+      {
+        "sel": "0x7dc0d1d0",
+        "name": "oracle",
+        "args": "",
+        "mut": "view"
+      },
+      {
+        "sel": "0x806da666",
+        "name": null,
+        "args": "address",
+        "mut": "payable"
+      },
+      {
+        "sel": "0x84b0196e",
+        "name": "eip712Domain",
+        "args": "",
+        "mut": "view"
+      },
+      {
+        "sel": "0x8aaf2a21",
+        "name": "setIntentFee",
+        "args": "uint256",
+        "mut": "nonpayable"
+      },
+      {
+        "sel": "0x8b4a6f23",
+        "name": "setMaxHops",
+        "args": "uint8",
+        "mut": "nonpayable"
+      },
+      {
+        "sel": "0x8ba49229",
+        "name": null,
+        "args": "(uint256,uint256,uint256,uint256,address,uint256)",
+        "mut": "payable"
+      },
+      {
+        "sel": "0x8da5cb5b",
+        "name": "owner",
+        "args": "",
+        "mut": "view"
+      },
+      {
+        "sel": "0x90bf91db",
+        "name": null,
+        "args": "address",
+        "mut": "view"
+      },
+      {
+        "sel": "0x948e286b",
+        "name": null,
+        "args": "uint256[],uint256[],(uint256,uint256,uint256,uint256,uint256,uint256)[]",
+        "mut": "payable"
+      },
+      {
+        "sel": "0x9e74bc3d",
+        "name": null,
+        "args": "address",
+        "mut": "view"
+      },
+      {
+        "sel": "0xa265f1fd",
+        "name": null,
+        "args": "uint256[],uint256[],(uint256,uint256,uint256,uint256,uint256,uint256)[]",
+        "mut": "payable"
+      },
+      {
+        "sel": "0xa42dce80",
+        "name": "setFeeCollector",
+        "args": "address",
+        "mut": "nonpayable"
+      },
+      {
+        "sel": "0xa6a491ff",
+        "name": null,
+        "args": "uint256",
+        "mut": "nonpayable"
+      },
+      {
+        "sel": "0xb83fa01b",
+        "name": null,
+        "args": "uint256[],uint256[],(uint256,uint256,uint256,uint256,uint256,uint256)[]",
+        "mut": "payable"
+      },
+      {
+        "sel": "0xba53bc31",
+        "name": null,
+        "args": "uint256",
+        "mut": "nonpayable"
+      },
+      {
+        "sel": "0xbfdad62e",
+        "name": null,
+        "args": "bool",
+        "mut": "nonpayable"
+      },
+      {
+        "sel": "0xc415b95c",
+        "name": "feeCollector",
+        "args": "",
+        "mut": "view"
+      },
+      {
+        "sel": "0xc45a0155",
+        "name": "factory",
+        "args": "",
+        "mut": "view"
+      },
+      {
+        "sel": "0xc8e3860b",
+        "name": null,
+        "args": "address,bool",
+        "mut": "nonpayable"
+      },
+      {
+        "sel": "0xc980c217",
+        "name": null,
+        "args": "",
+        "mut": "view"
+      },
+      {
+        "sel": "0xcc2a8874",
+        "name": null,
+        "args": "bool",
+        "mut": "nonpayable"
+      },
+      {
+        "sel": "0xd44c1563",
+        "name": null,
+        "args": "",
+        "mut": "view"
+      },
+      {
+        "sel": "0xe3c4cab4",
+        "name": null,
+        "args": "address",
+        "mut": "payable"
+      },
+      {
+        "sel": "0xf2fde38b",
+        "name": "transferOwnership",
+        "args": "address",
+        "mut": "nonpayable"
+      }
+    ]
+  },
+  "MultiHopRouter (old)": {
+    "addr": "0xCA8A097f627ef41Be12EbF7433F5B6b8A114D77b",
+    "nfuncs": 36,
+    "funcs": [
+      {
+        "sel": "0x10b7f7b8",
+        "name": null,
+        "args": "",
+        "mut": "view"
+      },
+      {
+        "sel": "0x1541105d",
+        "name": null,
+        "args": "address",
+        "mut": "view"
+      },
+      {
+        "sel": "0x1f0f4037",
+        "name": null,
+        "args": "address",
+        "mut": "view"
+      },
+      {
+        "sel": "0x3af2dc3e",
+        "name": null,
+        "args": "uint256",
+        "mut": "nonpayable"
+      },
+      {
+        "sel": "0x3d1cddc3",
+        "name": null,
+        "args": "uint256",
+        "mut": "view"
+      },
+      {
+        "sel": "0x3f888cbb",
+        "name": "maxHops",
+        "args": "",
+        "mut": "view"
+      },
+      {
+        "sel": "0x5993f716",
+        "name": "swapNonces",
+        "args": "address",
+        "mut": "view"
+      },
+      {
+        "sel": "0x5eeed917",
+        "name": null,
+        "args": "address,address",
+        "mut": "nonpayable"
+      },
+      {
+        "sel": "0x61c2145a",
+        "name": null,
+        "args": "uint256",
+        "mut": "nonpayable"
+      },
+      {
+        "sel": "0x65fcc13b",
+        "name": null,
+        "args": "(uint256,uint256,uint256)[]",
+        "mut": "view"
+      },
+      {
+        "sel": "0x70fb0430",
+        "name": "joinNonces",
+        "args": "address",
+        "mut": "view"
+      },
+      {
+        "sel": "0x715018a6",
+        "name": "renounceOwnership",
+        "args": "",
+        "mut": "nonpayable"
+      },
+      {
+        "sel": "0x736f41a2",
+        "name": null,
+        "args": "",
+        "mut": "view"
+      },
+      {
+        "sel": "0x7adbf973",
+        "name": "setOracle",
+        "args": "address",
+        "mut": "nonpayable"
+      },
+      {
+        "sel": "0x7dc0d1d0",
+        "name": "oracle",
+        "args": "",
+        "mut": "view"
+      },
+      {
+        "sel": "0x806da666",
+        "name": null,
+        "args": "address",
+        "mut": "payable"
+      },
+      {
+        "sel": "0x83026f21",
+        "name": null,
+        "args": "uint256[],uint256[],(uint256,uint256,uint256,uint256,uint256,uint256)[]",
+        "mut": "payable"
+      },
+      {
+        "sel": "0x84b0196e",
+        "name": "eip712Domain",
+        "args": "",
+        "mut": "view"
+      },
+      {
+        "sel": "0x8aaf2a21",
+        "name": "setIntentFee",
+        "args": "uint256",
+        "mut": "nonpayable"
+      },
+      {
+        "sel": "0x8b4a6f23",
+        "name": "setMaxHops",
+        "args": "uint8",
+        "mut": "nonpayable"
+      },
+      {
+        "sel": "0x8da5cb5b",
+        "name": "owner",
+        "args": "",
+        "mut": "view"
+      },
+      {
+        "sel": "0x90bf91db",
+        "name": null,
+        "args": "address",
+        "mut": "view"
+      },
+      {
+        "sel": "0x919f1801",
+        "name": null,
+        "args": "uint256[],uint256[],(uint256,uint256,uint256,uint256,uint256,uint256)[]",
+        "mut": "payable"
+      },
+      {
+        "sel": "0x93bc1937",
+        "name": null,
+        "args": "(uint256,uint256,uint256,uint256,uint256,uint256,uint256,uint256,uint256,uint256,uint256)[],uint256[],(uint256,uint256,uint256,uint256,uint256,uint256)[]",
+        "mut": "payable"
+      },
+      {
+        "sel": "0x9e74bc3d",
+        "name": null,
+        "args": "address",
+        "mut": "view"
+      },
+      {
+        "sel": "0xa42dce80",
+        "name": "setFeeCollector",
+        "args": "address",
+        "mut": "nonpayable"
+      },
+      {
+        "sel": "0xba53bc31",
+        "name": null,
+        "args": "uint256",
+        "mut": "nonpayable"
+      },
+      {
+        "sel": "0xbfdad62e",
+        "name": null,
+        "args": "bool",
+        "mut": "nonpayable"
+      },
+      {
+        "sel": "0xc415b95c",
+        "name": "feeCollector",
+        "args": "",
+        "mut": "view"
+      },
+      {
+        "sel": "0xc45a0155",
+        "name": "factory",
+        "args": "",
+        "mut": "view"
+      },
+      {
+        "sel": "0xc8e3860b",
+        "name": null,
+        "args": "address,bool",
+        "mut": "nonpayable"
+      },
+      {
+        "sel": "0xd44c1563",
+        "name": null,
+        "args": "",
+        "mut": "view"
+      },
+      {
+        "sel": "0xe3c4cab4",
+        "name": null,
+        "args": "address",
+        "mut": "payable"
+      },
+      {
+        "sel": "0xe428d25c",
+        "name": null,
+        "args": "uint256[],uint256[],(uint256,uint256,uint256,uint256,uint256,uint256)[]",
+        "mut": "payable"
+      },
+      {
+        "sel": "0xf155123d",
+        "name": null,
+        "args": "",
+        "mut": "nonpayable"
+      },
+      {
+        "sel": "0xf2fde38b",
+        "name": "transferOwnership",
+        "args": "address",
+        "mut": "nonpayable"
+      }
+    ]
+  },
+  "PythLazerPriceOracle": {
+    "addr": "0x379dDf0B33aEf387426Bb9d30990A6c8CE3479F2",
+    "nfuncs": 21,
+    "funcs": [
+      {
+        "sel": "0x06fdde03",
+        "name": "name",
+        "args": "",
+        "mut": "view"
+      },
+      {
+        "sel": "0x099a04e5",
+        "name": "rescueETH",
+        "args": "address,uint256",
+        "mut": "nonpayable"
+      },
+      {
+        "sel": "0x220225e4",
+        "name": null,
+        "args": "uint32",
+        "mut": "view"
+      },
+      {
+        "sel": "0x442082fa",
+        "name": "feedConfigs",
+        "args": "address",
+        "mut": "view"
+      },
+      {
+        "sel": "0x5d7b5ddc",
+        "name": null,
+        "args": "address",
+        "mut": "view"
+      },
+      {
+        "sel": "0x715018a6",
+        "name": "renounceOwnership",
+        "args": "",
+        "mut": "nonpayable"
+      },
+      {
+        "sel": "0x84ee4a60",
+        "name": "pythLazer",
+        "args": "",
+        "mut": "view"
+      },
+      {
+        "sel": "0x8da5cb5b",
+        "name": "owner",
+        "args": "",
+        "mut": "view"
+      },
+      {
+        "sel": "0x9efd6f72",
+        "name": "getAssetDecimals",
+        "args": "address",
+        "mut": "view"
+      },
+      {
+        "sel": "0xb2118a8d",
+        "name": "rescueERC20",
+        "args": "address,address,uint256",
+        "mut": "nonpayable"
+      },
+      {
+        "sel": "0xb5db2d78",
+        "name": null,
+        "args": "bytes[],(address,uint256,uint256,uint256,uint256,uint256)[]",
+        "mut": "payable"
+      },
+      {
+        "sel": "0xb939b830",
+        "name": null,
+        "args": "address",
+        "mut": "view"
+      },
+      {
+        "sel": "0xba860033",
+        "name": "getQuote",
+        "args": "uint256,address",
+        "mut": "view"
+      },
+      {
+        "sel": "0xbacf9946",
+        "name": null,
+        "args": "address,bool",
+        "mut": "nonpayable"
+      },
+      {
+        "sel": "0xc8ccca23",
+        "name": null,
+        "args": "uint32",
+        "mut": "view"
+      },
+      {
+        "sel": "0xd3d92127",
+        "name": "isTrustedSigner",
+        "args": "address",
+        "mut": "view"
+      },
+      {
+        "sel": "0xd52d1205",
+        "name": null,
+        "args": "address[],uint32[],uint256[],uint256[],uint256[]",
+        "mut": "view"
+      },
+      {
+        "sel": "0xe224aa00",
+        "name": null,
+        "args": "address[],uint256[],uint256[]",
+        "mut": "nonpayable"
+      },
+      {
+        "sel": "0xedb1e47a",
+        "name": null,
+        "args": "address,uint256,uint256",
+        "mut": "nonpayable"
+      },
+      {
+        "sel": "0xf2fde38b",
+        "name": "transferOwnership",
+        "args": "address",
+        "mut": "nonpayable"
+      },
+      {
+        "sel": "0xfdf2ed1e",
+        "name": null,
+        "args": "address,uint32,uint256,uint256,uint256",
+        "mut": "nonpayable"
+      }
+    ]
+  },
+  "OracleManager (pool)": {
+    "addr": "0xf3E9deFa5Be4014bDc1E9FEa5BcaCabcb74E5b6A",
+    "nfuncs": 55,
+    "funcs": [
+      {
+        "sel": "0x01ffc9a7",
+        "name": "supportsInterface",
+        "args": "bytes4",
+        "mut": "view"
+      },
+      {
+        "sel": "0x04f171e9",
+        "name": null,
+        "args": "uint256,uint256,uint256,uint256",
+        "mut": "view"
+      },
+      {
+        "sel": "0x07fe30a6",
+        "name": null,
+        "args": "",
+        "mut": "view"
+      },
+      {
+        "sel": "0x099e9d63",
+        "name": null,
+        "args": "uint256",
+        "mut": "view"
+      },
+      {
+        "sel": "0x0bd85e1b",
+        "name": null,
+        "args": "uint256,uint256,uint256",
+        "mut": "view"
+      },
+      {
+        "sel": "0x147e291f",
+        "name": "toggleEmergencyPause",
+        "args": "",
+        "mut": "nonpayable"
+      },
+      {
+        "sel": "0x15a27c99",
+        "name": null,
+        "args": "",
+        "mut": "view"
+      },
+      {
+        "sel": "0x16eacf2b",
+        "name": null,
+        "args": "uint256,uint256,uint256",
+        "mut": "view"
+      },
+      {
+        "sel": "0x1ec473db",
+        "name": null,
+        "args": "",
+        "mut": "view"
+      },
+      {
+        "sel": "0x20df4359",
+        "name": "EMERGENCY_ROLE",
+        "args": "",
+        "mut": "view"
+      },
+      {
+        "sel": "0x248a9ca3",
+        "name": "getRoleAdmin",
+        "args": "uint256",
+        "mut": "view"
+      },
+      {
+        "sel": "0x27c830a9",
+        "name": "emergencyPaused",
+        "args": "",
+        "mut": "view"
+      },
+      {
+        "sel": "0x2845c16a",
+        "name": null,
+        "args": "",
+        "mut": "view"
+      },
+      {
+        "sel": "0x28ab2c9b",
+        "name": null,
+        "args": "",
+        "mut": "view"
+      },
+      {
+        "sel": "0x2a7ea33b",
+        "name": null,
+        "args": "uint256",
+        "mut": "view"
+      },
+      {
+        "sel": "0x2ee384cb",
+        "name": null,
+        "args": "",
+        "mut": "view"
+      },
+      {
+        "sel": "0x2f2ff15d",
+        "name": "grantRole",
+        "args": "uint256,address",
+        "mut": "nonpayable"
+      },
+      {
+        "sel": "0x36568abe",
+        "name": "renounceRole",
+        "args": "uint256,address",
+        "mut": "nonpayable"
+      },
+      {
+        "sel": "0x38a80447",
+        "name": null,
+        "args": "",
+        "mut": "view"
+      },
+      {
+        "sel": "0x38b2718e",
+        "name": null,
+        "args": "uint256",
+        "mut": "view"
+      },
+      {
+        "sel": "0x4479091d",
+        "name": null,
+        "args": "bytes,uint256",
+        "mut": "nonpayable"
+      },
+      {
+        "sel": "0x44f196b9",
+        "name": null,
+        "args": "",
+        "mut": "view"
+      },
+      {
+        "sel": "0x672ba933",
+        "name": null,
+        "args": "address[],uint256[]",
+        "mut": "view"
+      },
+      {
+        "sel": "0x73878d35",
+        "name": null,
+        "args": "uint256",
+        "mut": "view"
+      },
+      {
+        "sel": "0x76baac34",
+        "name": null,
+        "args": "uint256",
+        "mut": "view"
+      },
+      {
+        "sel": "0x79502c55",
+        "name": "config",
+        "args": "",
+        "mut": "view"
+      },
+      {
+        "sel": "0x808dc47e",
+        "name": null,
+        "args": "uint256,uint256",
+        "mut": "nonpayable"
+      },
+      {
+        "sel": "0x872f56ef",
+        "name": null,
+        "args": "address",
+        "mut": "nonpayable"
+      },
+      {
+        "sel": "0x91846bab",
+        "name": null,
+        "args": "",
+        "mut": "nonpayable"
+      },
+      {
+        "sel": "0x91d14854",
+        "name": "hasRole",
+        "args": "uint256,address",
+        "mut": "view"
+      },
+      {
+        "sel": "0x94444b48",
+        "name": null,
+        "args": "",
+        "mut": "view"
+      },
+      {
+        "sel": "0x9b521931",
+        "name": null,
+        "args": "uint256",
+        "mut": "view"
+      },
+      {
+        "sel": "0x9e422447",
+        "name": "clamp",
+        "args": "uint256,uint256,uint256",
+        "mut": "view"
+      },
+      {
+        "sel": "0xa217fddf",
+        "name": "DEFAULT_ADMIN_ROLE",
+        "args": "",
+        "mut": "view"
+      },
+      {
+        "sel": "0xa4d19feb",
+        "name": "CONFIG_ROLE",
+        "args": "",
+        "mut": "view"
+      },
+      {
+        "sel": "0xa85b4e0f",
+        "name": null,
+        "args": "uint256,uint256,uint256",
+        "mut": "view"
+      },
+      {
+        "sel": "0xaab3d0d5",
+        "name": null,
+        "args": "uint256[],uint256[]",
+        "mut": "view"
+      },
+      {
+        "sel": "0xae12b175",
+        "name": null,
+        "args": "uint256,uint256,uint256,uint256,uint256,uint256,uint256,uint256,uint256,uint256,uint256,uint256,uint256,uint256,uint256,uint256,uint256,uint256,uint256,uint256,uint256,uint256,uint256,uint256,uint256,uint256,uint256,uint256,uint256,uint256,uint256,uint8,uint256,uint256,uint256,uint256,uint256,uint256,uint256,uint256,uint256,uint256,uint256",
+        "mut": "nonpayable"
+      },
+      {
+        "sel": "0xb0459ca2",
+        "name": null,
+        "args": "",
+        "mut": "view"
+      },
+      {
+        "sel": "0xb1319812",
+        "name": null,
+        "args": "address",
+        "mut": "view"
+      },
+      {
+        "sel": "0xb86ec9e7",
+        "name": null,
+        "args": "uint256,uint256,uint256",
+        "mut": "view"
+      },
+      {
+        "sel": "0xbcf44cab",
+        "name": null,
+        "args": "address,uint256",
+        "mut": "view"
+      },
+      {
+        "sel": "0xc3257131",
+        "name": null,
+        "args": "address,uint256",
+        "mut": "view"
+      },
+      {
+        "sel": "0xc5a0bad5",
+        "name": null,
+        "args": "uint256",
+        "mut": "view"
+      },
+      {
+        "sel": "0xcd882ace",
+        "name": null,
+        "args": "",
+        "mut": "view"
+      },
+      {
+        "sel": "0xd547741f",
+        "name": "revokeRole",
+        "args": "uint256,address",
+        "mut": "nonpayable"
+      },
+      {
+        "sel": "0xdac0eb07",
+        "name": "B",
+        "args": "uint256",
+        "mut": "view"
+      },
+      {
+        "sel": "0xe065d193",
+        "name": null,
+        "args": "",
+        "mut": "view"
+      },
+      {
+        "sel": "0xe093a157",
+        "name": "abs",
+        "args": "uint256,uint256",
+        "mut": "view"
+      },
+      {
+        "sel": "0xe1966fc4",
+        "name": null,
+        "args": "uint256",
+        "mut": "view"
+      },
+      {
+        "sel": "0xe1b9b1c4",
+        "name": null,
+        "args": "",
+        "mut": "view"
+      },
+      {
+        "sel": "0xebf279d3",
+        "name": null,
+        "args": "uint256,uint256",
+        "mut": "view"
+      },
+      {
+        "sel": "0xf1443da0",
+        "name": null,
+        "args": "",
+        "mut": "view"
+      },
+      {
+        "sel": "0xf6392d22",
+        "name": null,
+        "args": "uint256,uint256",
+        "mut": "view"
+      },
+      {
+        "sel": "0xf8294c5d",
+        "name": null,
+        "args": "",
+        "mut": "view"
+      }
+    ]
+  },
+  "OracleManager (createArg)": {
+    "addr": "0xae9fe22cad4f3d9012d38c69a22675e0e4ed9757",
+    "nfuncs": 55,
+    "funcs": [
+      {
+        "sel": "0x01ffc9a7",
+        "name": "supportsInterface",
+        "args": "bytes4",
+        "mut": "view"
+      },
+      {
+        "sel": "0x04f171e9",
+        "name": null,
+        "args": "uint256,uint256,uint256,uint256",
+        "mut": "view"
+      },
+      {
+        "sel": "0x07fe30a6",
+        "name": null,
+        "args": "",
+        "mut": "view"
+      },
+      {
+        "sel": "0x099e9d63",
+        "name": null,
+        "args": "uint256",
+        "mut": "view"
+      },
+      {
+        "sel": "0x0bd85e1b",
+        "name": null,
+        "args": "uint256,uint256,uint256",
+        "mut": "view"
+      },
+      {
+        "sel": "0x147e291f",
+        "name": "toggleEmergencyPause",
+        "args": "",
+        "mut": "nonpayable"
+      },
+      {
+        "sel": "0x15a27c99",
+        "name": null,
+        "args": "",
+        "mut": "view"
+      },
+      {
+        "sel": "0x16eacf2b",
+        "name": null,
+        "args": "uint256,uint256,uint256",
+        "mut": "view"
+      },
+      {
+        "sel": "0x1ec473db",
+        "name": null,
+        "args": "",
+        "mut": "view"
+      },
+      {
+        "sel": "0x20df4359",
+        "name": "EMERGENCY_ROLE",
+        "args": "",
+        "mut": "view"
+      },
+      {
+        "sel": "0x248a9ca3",
+        "name": "getRoleAdmin",
+        "args": "uint256",
+        "mut": "view"
+      },
+      {
+        "sel": "0x27c830a9",
+        "name": "emergencyPaused",
+        "args": "",
+        "mut": "view"
+      },
+      {
+        "sel": "0x2845c16a",
+        "name": null,
+        "args": "",
+        "mut": "view"
+      },
+      {
+        "sel": "0x28ab2c9b",
+        "name": null,
+        "args": "",
+        "mut": "view"
+      },
+      {
+        "sel": "0x2a7ea33b",
+        "name": null,
+        "args": "uint256",
+        "mut": "view"
+      },
+      {
+        "sel": "0x2ee384cb",
+        "name": null,
+        "args": "",
+        "mut": "view"
+      },
+      {
+        "sel": "0x2f2ff15d",
+        "name": "grantRole",
+        "args": "uint256,address",
+        "mut": "nonpayable"
+      },
+      {
+        "sel": "0x36568abe",
+        "name": "renounceRole",
+        "args": "uint256,address",
+        "mut": "nonpayable"
+      },
+      {
+        "sel": "0x38a80447",
+        "name": null,
+        "args": "",
+        "mut": "view"
+      },
+      {
+        "sel": "0x38b2718e",
+        "name": null,
+        "args": "uint256",
+        "mut": "view"
+      },
+      {
+        "sel": "0x4479091d",
+        "name": null,
+        "args": "bytes,uint256",
+        "mut": "nonpayable"
+      },
+      {
+        "sel": "0x44f196b9",
+        "name": null,
+        "args": "",
+        "mut": "view"
+      },
+      {
+        "sel": "0x672ba933",
+        "name": null,
+        "args": "address[],uint256[]",
+        "mut": "view"
+      },
+      {
+        "sel": "0x73878d35",
+        "name": null,
+        "args": "uint256",
+        "mut": "view"
+      },
+      {
+        "sel": "0x76baac34",
+        "name": null,
+        "args": "uint256",
+        "mut": "view"
+      },
+      {
+        "sel": "0x79502c55",
+        "name": "config",
+        "args": "",
+        "mut": "view"
+      },
+      {
+        "sel": "0x808dc47e",
+        "name": null,
+        "args": "uint256,uint256",
+        "mut": "nonpayable"
+      },
+      {
+        "sel": "0x872f56ef",
+        "name": null,
+        "args": "address",
+        "mut": "nonpayable"
+      },
+      {
+        "sel": "0x91846bab",
+        "name": null,
+        "args": "",
+        "mut": "nonpayable"
+      },
+      {
+        "sel": "0x91d14854",
+        "name": "hasRole",
+        "args": "uint256,address",
+        "mut": "view"
+      },
+      {
+        "sel": "0x94444b48",
+        "name": null,
+        "args": "",
+        "mut": "view"
+      },
+      {
+        "sel": "0x9b521931",
+        "name": null,
+        "args": "uint256",
+        "mut": "view"
+      },
+      {
+        "sel": "0x9e422447",
+        "name": "clamp",
+        "args": "uint256,uint256,uint256",
+        "mut": "view"
+      },
+      {
+        "sel": "0xa217fddf",
+        "name": "DEFAULT_ADMIN_ROLE",
+        "args": "",
+        "mut": "view"
+      },
+      {
+        "sel": "0xa4d19feb",
+        "name": "CONFIG_ROLE",
+        "args": "",
+        "mut": "view"
+      },
+      {
+        "sel": "0xa85b4e0f",
+        "name": null,
+        "args": "uint256,uint256,uint256",
+        "mut": "view"
+      },
+      {
+        "sel": "0xaab3d0d5",
+        "name": null,
+        "args": "uint256[],uint256[]",
+        "mut": "view"
+      },
+      {
+        "sel": "0xae12b175",
+        "name": null,
+        "args": "uint256,uint256,uint256,uint256,uint256,uint256,uint256,uint256,uint256,uint256,uint256,uint256,uint256,uint256,uint256,uint256,uint256,uint256,uint256,uint256,uint256,uint256,uint256,uint256,uint256,uint256,uint256,uint256,uint256,uint256,uint256,uint8,uint256,uint256,uint256,uint256,uint256,uint256,uint256,uint256,uint256,uint256,uint256",
+        "mut": "nonpayable"
+      },
+      {
+        "sel": "0xb0459ca2",
+        "name": null,
+        "args": "",
+        "mut": "view"
+      },
+      {
+        "sel": "0xb1319812",
+        "name": null,
+        "args": "address",
+        "mut": "view"
+      },
+      {
+        "sel": "0xb86ec9e7",
+        "name": null,
+        "args": "uint256,uint256,uint256",
+        "mut": "view"
+      },
+      {
+        "sel": "0xbcf44cab",
+        "name": null,
+        "args": "address,uint256",
+        "mut": "view"
+      },
+      {
+        "sel": "0xc3257131",
+        "name": null,
+        "args": "address,uint256",
+        "mut": "view"
+      },
+      {
+        "sel": "0xc5a0bad5",
+        "name": null,
+        "args": "uint256",
+        "mut": "view"
+      },
+      {
+        "sel": "0xcd882ace",
+        "name": null,
+        "args": "",
+        "mut": "view"
+      },
+      {
+        "sel": "0xd547741f",
+        "name": "revokeRole",
+        "args": "uint256,address",
+        "mut": "nonpayable"
+      },
+      {
+        "sel": "0xdac0eb07",
+        "name": "B",
+        "args": "uint256",
+        "mut": "view"
+      },
+      {
+        "sel": "0xe065d193",
+        "name": null,
+        "args": "",
+        "mut": "view"
+      },
+      {
+        "sel": "0xe093a157",
+        "name": "abs",
+        "args": "uint256,uint256",
+        "mut": "view"
+      },
+      {
+        "sel": "0xe1966fc4",
+        "name": null,
+        "args": "uint256",
+        "mut": "view"
+      },
+      {
+        "sel": "0xe1b9b1c4",
+        "name": null,
+        "args": "",
+        "mut": "view"
+      },
+      {
+        "sel": "0xebf279d3",
+        "name": null,
+        "args": "uint256,uint256",
+        "mut": "view"
+      },
+      {
+        "sel": "0xf1443da0",
+        "name": null,
+        "args": "",
+        "mut": "view"
+      },
+      {
+        "sel": "0xf6392d22",
+        "name": null,
+        "args": "uint256,uint256",
+        "mut": "view"
+      },
+      {
+        "sel": "0xf8294c5d",
+        "name": null,
+        "args": "",
+        "mut": "view"
+      }
+    ]
+  },
+  "PriceStore slot22": {
+    "addr": "0x4548b52aac9E6b7702024e253046eBf1fa683994",
+    "nfuncs": 17,
+    "funcs": [
+      {
+        "sel": "0x05d23d2e",
+        "name": null,
+        "args": "address",
+        "mut": "view"
+      },
+      {
+        "sel": "0x0ad19894",
+        "name": null,
+        "args": "address,uint256",
+        "mut": "nonpayable"
+      },
+      {
+        "sel": "0x20d40ca0",
+        "name": null,
+        "args": "address,uint8,uint256,uint256,uint256,uint256,uint256,(address,uint8,uint256,uint256,uint256,uint256)[],uint256,uint256,uint256,bool,uint256,uint256,uint256,uint256,(address,uint256)[],address,address,address,address",
+        "mut": "nonpayable"
+      },
+      {
+        "sel": "0x367d4e4d",
+        "name": null,
+        "args": "uint256,address,uint8,uint256,uint256,uint256,uint256,address,uint8,uint256,uint256,uint256,uint256,uint256,uint256,bool,uint256,uint256,uint256,uint256,address,(address,uint256)[],bool,address,address,address,bool",
+        "mut": "nonpayable"
+      },
+      {
+        "sel": "0x3963f158",
+        "name": null,
+        "args": "address,uint8,uint256,uint256,uint256,uint256,address,uint8,uint256,uint256,uint256,uint256,address,uint8,uint256,uint256,uint256,uint256,address,uint8,uint256,uint256,uint256,uint256,uint256,uint256,bool,uint256,uint256,uint256,uint256,(address,uint256)[],uint256,address",
+        "mut": "nonpayable"
+      },
+      {
+        "sel": "0x431db7f7",
+        "name": null,
+        "args": "address,uint8,uint256,uint256,uint256,uint256,uint256,(address,uint8,uint256,uint256,uint256,uint256)[],uint256,uint256,uint256,bool,uint256,uint256,uint256,uint256,(address,uint256)[],address,address,address,address",
+        "mut": "nonpayable"
+      },
+      {
+        "sel": "0x485cc955",
+        "name": "initialize",
+        "args": "address,address",
+        "mut": "nonpayable"
+      },
+      {
+        "sel": "0x578bd2b2",
+        "name": null,
+        "args": "address",
+        "mut": "nonpayable"
+      },
+      {
+        "sel": "0x715018a6",
+        "name": "renounceOwnership",
+        "args": "",
+        "mut": "nonpayable"
+      },
+      {
+        "sel": "0x7995aa0c",
+        "name": null,
+        "args": "address,uint8,uint256,uint256,uint256,uint256,address,uint8,uint256,uint256,uint256,uint256,uint256,uint256,bool,uint256,uint256,uint256,uint256,uint256,(address,uint256)[],address,address,address,address,bool",
+        "mut": "nonpayable"
+      },
+      {
+        "sel": "0x7e72c7d7",
+        "name": "deregisterPool",
+        "args": "address",
+        "mut": "nonpayable"
+      },
+      {
+        "sel": "0x8da5cb5b",
+        "name": "owner",
+        "args": "",
+        "mut": "view"
+      },
+      {
+        "sel": "0x941723cc",
+        "name": "poolRegistrar",
+        "args": "",
+        "mut": "view"
+      },
+      {
+        "sel": "0xabd90846",
+        "name": "registerPool",
+        "args": "address",
+        "mut": "nonpayable"
+      },
+      {
+        "sel": "0xd3739166",
+        "name": null,
+        "args": "address,uint8,uint256,uint256,uint256,uint256,address,uint8,uint256,uint256,uint256,uint256,uint256,uint256,bool,uint256,uint256,uint256,uint256,uint256,(address,uint256)[],address,address,address,address,bool",
+        "mut": "nonpayable"
+      },
+      {
+        "sel": "0xe816b393",
+        "name": "authorizedPools",
+        "args": "address",
+        "mut": "view"
+      },
+      {
+        "sel": "0xf2fde38b",
+        "name": "transferOwnership",
+        "args": "address",
+        "mut": "nonpayable"
+      }
+    ]
+  },
+  "PriceStore slot23": {
+    "addr": "0x396050EE087457bF0BBb096309163d3e0554ED83",
+    "nfuncs": 17,
+    "funcs": [
+      {
+        "sel": "0x05d23d2e",
+        "name": null,
+        "args": "address",
+        "mut": "view"
+      },
+      {
+        "sel": "0x0ad19894",
+        "name": null,
+        "args": "address,uint256",
+        "mut": "nonpayable"
+      },
+      {
+        "sel": "0x20d40ca0",
+        "name": null,
+        "args": "address,uint8,uint256,uint256,uint256,uint256,uint256,(address,uint8,uint256,uint256,uint256,uint256)[],uint256,uint256,uint256,bool,uint256,uint256,uint256,uint256,(address,uint256)[],address,address,address,address",
+        "mut": "nonpayable"
+      },
+      {
+        "sel": "0x367d4e4d",
+        "name": null,
+        "args": "uint256,address,uint8,uint256,uint256,uint256,uint256,address,uint8,uint256,uint256,uint256,uint256,uint256,uint256,bool,uint256,uint256,uint256,uint256,address,(address,uint256)[],bool,address,address,address,bool",
+        "mut": "nonpayable"
+      },
+      {
+        "sel": "0x3963f158",
+        "name": null,
+        "args": "address,uint8,uint256,uint256,uint256,uint256,address,uint8,uint256,uint256,uint256,uint256,address,uint8,uint256,uint256,uint256,uint256,address,uint8,uint256,uint256,uint256,uint256,uint256,uint256,bool,uint256,uint256,uint256,uint256,(address,uint256)[],uint256,address",
+        "mut": "nonpayable"
+      },
+      {
+        "sel": "0x431db7f7",
+        "name": null,
+        "args": "address,uint8,uint256,uint256,uint256,uint256,uint256,(address,uint8,uint256,uint256,uint256,uint256)[],uint256,uint256,uint256,bool,uint256,uint256,uint256,uint256,(address,uint256)[],address,address,address,address",
+        "mut": "nonpayable"
+      },
+      {
+        "sel": "0x485cc955",
+        "name": "initialize",
+        "args": "address,address",
+        "mut": "nonpayable"
+      },
+      {
+        "sel": "0x578bd2b2",
+        "name": null,
+        "args": "address",
+        "mut": "nonpayable"
+      },
+      {
+        "sel": "0x715018a6",
+        "name": "renounceOwnership",
+        "args": "",
+        "mut": "nonpayable"
+      },
+      {
+        "sel": "0x7995aa0c",
+        "name": null,
+        "args": "address,uint8,uint256,uint256,uint256,uint256,address,uint8,uint256,uint256,uint256,uint256,uint256,uint256,bool,uint256,uint256,uint256,uint256,uint256,(address,uint256)[],address,address,address,address,bool",
+        "mut": "nonpayable"
+      },
+      {
+        "sel": "0x7e72c7d7",
+        "name": "deregisterPool",
+        "args": "address",
+        "mut": "nonpayable"
+      },
+      {
+        "sel": "0x8da5cb5b",
+        "name": "owner",
+        "args": "",
+        "mut": "view"
+      },
+      {
+        "sel": "0x941723cc",
+        "name": "poolRegistrar",
+        "args": "",
+        "mut": "view"
+      },
+      {
+        "sel": "0xabd90846",
+        "name": "registerPool",
+        "args": "address",
+        "mut": "nonpayable"
+      },
+      {
+        "sel": "0xd3739166",
+        "name": null,
+        "args": "address,uint8,uint256,uint256,uint256,uint256,address,uint8,uint256,uint256,uint256,uint256,uint256,uint256,bool,uint256,uint256,uint256,uint256,uint256,(address,uint256)[],address,address,address,address,bool",
+        "mut": "nonpayable"
+      },
+      {
+        "sel": "0xe816b393",
+        "name": "authorizedPools",
+        "args": "address",
+        "mut": "view"
+      },
+      {
+        "sel": "0xf2fde38b",
+        "name": "transferOwnership",
+        "args": "address",
+        "mut": "nonpayable"
+      }
+    ]
+  },
+  "Registry (factory)": {
+    "addr": "0x552338adae47906FBE6DB76Bc8CC776958EF5621",
+    "nfuncs": 15,
+    "funcs": [
+      {
+        "sel": "0x20d40ca0",
+        "name": null,
+        "args": "address,uint8,uint256,uint256,uint256,uint256,uint256,(address,uint8,uint256,uint256,uint256,uint256)[],uint256,uint256,uint256,bool,uint256,uint256,uint256,uint256,(address,uint256)[],address,address,address,address",
+        "mut": "nonpayable"
+      },
+      {
+        "sel": "0x367d4e4d",
+        "name": null,
+        "args": "uint256,address,uint8,uint256,uint256,uint256,uint256,address,uint8,uint256,uint256,uint256,uint256,uint256,uint256,bool,uint256,uint256,uint256,uint256,address,(address,uint256)[],bool,address,address,address,bool",
+        "mut": "nonpayable"
+      },
+      {
+        "sel": "0x3963f158",
+        "name": null,
+        "args": "address,uint8,uint256,uint256,uint256,uint256,address,uint8,uint256,uint256,uint256,uint256,address,uint8,uint256,uint256,uint256,uint256,address,uint8,uint256,uint256,uint256,uint256,uint256,uint256,bool,uint256,uint256,uint256,uint256,(address,uint256)[],uint256,address",
+        "mut": "nonpayable"
+      },
+      {
+        "sel": "0x431db7f7",
+        "name": null,
+        "args": "address,uint8,uint256,uint256,uint256,uint256,uint256,(address,uint8,uint256,uint256,uint256,uint256)[],uint256,uint256,uint256,bool,uint256,uint256,uint256,uint256,(address,uint256)[],address,address,address,address",
+        "mut": "nonpayable"
+      },
+      {
+        "sel": "0x485cc955",
+        "name": "initialize",
+        "args": "address,address",
+        "mut": "nonpayable"
+      },
+      {
+        "sel": "0x578bd2b2",
+        "name": null,
+        "args": "address",
+        "mut": "nonpayable"
+      },
+      {
+        "sel": "0x715018a6",
+        "name": "renounceOwnership",
+        "args": "",
+        "mut": "nonpayable"
+      },
+      {
+        "sel": "0x7995aa0c",
+        "name": null,
+        "args": "address,uint8,uint256,uint256,uint256,uint256,address,uint8,uint256,uint256,uint256,uint256,uint256,uint256,bool,uint256,uint256,uint256,uint256,uint256,(address,uint256)[],address,address,address,address,bool",
+        "mut": "nonpayable"
+      },
+      {
+        "sel": "0x7e72c7d7",
+        "name": "deregisterPool",
+        "args": "address",
+        "mut": "nonpayable"
+      },
+      {
+        "sel": "0x8da5cb5b",
+        "name": "owner",
+        "args": "",
+        "mut": "view"
+      },
+      {
+        "sel": "0x941723cc",
+        "name": "poolRegistrar",
+        "args": "",
+        "mut": "view"
+      },
+      {
+        "sel": "0xabd90846",
+        "name": "registerPool",
+        "args": "address",
+        "mut": "nonpayable"
+      },
+      {
+        "sel": "0xd3739166",
+        "name": null,
+        "args": "address,uint8,uint256,uint256,uint256,uint256,address,uint8,uint256,uint256,uint256,uint256,uint256,uint256,bool,uint256,uint256,uint256,uint256,uint256,(address,uint256)[],address,address,address,address,bool",
+        "mut": "nonpayable"
+      },
+      {
+        "sel": "0xe816b393",
+        "name": "authorizedPools",
+        "args": "address",
+        "mut": "view"
+      },
+      {
+        "sel": "0xf2fde38b",
+        "name": "transferOwnership",
+        "args": "address",
+        "mut": "nonpayable"
+      }
+    ]
+  },
+  "Registry (early)": {
+    "addr": "0x419469e6Ee21C4497cb3FFE0B8C4885CF0639ED1",
+    "nfuncs": 15,
+    "funcs": [
+      {
+        "sel": "0x20d40ca0",
+        "name": null,
+        "args": "address,uint8,uint256,uint256,uint256,uint256,uint256,(address,uint8,uint256,uint256,uint256,uint256)[],uint256,uint256,uint256,bool,uint256,uint256,uint256,uint256,(address,uint256)[],address,address,address,address",
+        "mut": "nonpayable"
+      },
+      {
+        "sel": "0x367d4e4d",
+        "name": null,
+        "args": "uint256,address,uint8,uint256,uint256,uint256,uint256,address,uint8,uint256,uint256,uint256,uint256,uint256,uint256,bool,uint256,uint256,uint256,uint256,address,(address,uint256)[],bool,address,address,address,bool",
+        "mut": "nonpayable"
+      },
+      {
+        "sel": "0x3963f158",
+        "name": null,
+        "args": "address,uint8,uint256,uint256,uint256,uint256,address,uint8,uint256,uint256,uint256,uint256,address,uint8,uint256,uint256,uint256,uint256,address,uint8,uint256,uint256,uint256,uint256,uint256,uint256,bool,uint256,uint256,uint256,uint256,(address,uint256)[],uint256,address",
+        "mut": "nonpayable"
+      },
+      {
+        "sel": "0x431db7f7",
+        "name": null,
+        "args": "address,uint8,uint256,uint256,uint256,uint256,uint256,(address,uint8,uint256,uint256,uint256,uint256)[],uint256,uint256,uint256,bool,uint256,uint256,uint256,uint256,(address,uint256)[],address,address,address,address",
+        "mut": "nonpayable"
+      },
+      {
+        "sel": "0x485cc955",
+        "name": "initialize",
+        "args": "address,address",
+        "mut": "nonpayable"
+      },
+      {
+        "sel": "0x578bd2b2",
+        "name": null,
+        "args": "address",
+        "mut": "nonpayable"
+      },
+      {
+        "sel": "0x715018a6",
+        "name": "renounceOwnership",
+        "args": "",
+        "mut": "nonpayable"
+      },
+      {
+        "sel": "0x7995aa0c",
+        "name": null,
+        "args": "address,uint8,uint256,uint256,uint256,uint256,address,uint8,uint256,uint256,uint256,uint256,uint256,uint256,bool,uint256,uint256,uint256,uint256,uint256,(address,uint256)[],address,address,address,address,bool",
+        "mut": "nonpayable"
+      },
+      {
+        "sel": "0x7e72c7d7",
+        "name": "deregisterPool",
+        "args": "address",
+        "mut": "nonpayable"
+      },
+      {
+        "sel": "0x8da5cb5b",
+        "name": "owner",
+        "args": "",
+        "mut": "view"
+      },
+      {
+        "sel": "0x941723cc",
+        "name": "poolRegistrar",
+        "args": "",
+        "mut": "view"
+      },
+      {
+        "sel": "0xabd90846",
+        "name": "registerPool",
+        "args": "address",
+        "mut": "nonpayable"
+      },
+      {
+        "sel": "0xd3739166",
+        "name": null,
+        "args": "address,uint8,uint256,uint256,uint256,uint256,address,uint8,uint256,uint256,uint256,uint256,uint256,uint256,bool,uint256,uint256,uint256,uint256,uint256,(address,uint256)[],address,address,address,address,bool",
+        "mut": "nonpayable"
+      },
+      {
+        "sel": "0xe816b393",
+        "name": "authorizedPools",
+        "args": "address",
+        "mut": "view"
+      },
+      {
+        "sel": "0xf2fde38b",
+        "name": "transferOwnership",
+        "args": "address",
+        "mut": "nonpayable"
+      }
+    ]
+  },
+  "SharedComponent": {
+    "addr": "0x3006c3D7AA06D8702e5Bd14c0926262051297D6e",
+    "nfuncs": 19,
+    "funcs": [
+      {
+        "sel": "0x00d7fad1",
+        "name": null,
+        "args": "address,address",
+        "mut": "view"
+      },
+      {
+        "sel": "0x0792d513",
+        "name": "poolConfigs",
+        "args": "address",
+        "mut": "view"
+      },
+      {
+        "sel": "0x096db53b",
+        "name": null,
+        "args": "address,address,uint256,uint256,uint256,bool,address,address",
+        "mut": "nonpayable"
+      },
+      {
+        "sel": "0x19004385",
+        "name": null,
+        "args": "address",
+        "mut": "view"
+      },
+      {
+        "sel": "0x30ad9a88",
+        "name": null,
+        "args": "address,bool",
+        "mut": "nonpayable"
+      },
+      {
+        "sel": "0x50bc2e96",
+        "name": null,
+        "args": "address,bool",
+        "mut": "nonpayable"
+      },
+      {
+        "sel": "0x574a6c22",
+        "name": null,
+        "args": "",
+        "mut": "view"
+      },
+      {
+        "sel": "0x6a146024",
+        "name": "WAD",
+        "args": "",
+        "mut": "view"
+      },
+      {
+        "sel": "0x715018a6",
+        "name": "renounceOwnership",
+        "args": "",
+        "mut": "nonpayable"
+      },
+      {
+        "sel": "0x78d72daa",
+        "name": null,
+        "args": "address,address,uint256,uint256,uint256,uint256,address,bool,address,address,(uint256,uint256)[]",
+        "mut": "view"
+      },
+      {
+        "sel": "0x80d433f5",
+        "name": null,
+        "args": "address",
+        "mut": "nonpayable"
+      },
+      {
+        "sel": "0x8da5cb5b",
+        "name": "owner",
+        "args": "",
+        "mut": "view"
+      },
+      {
+        "sel": "0xa0ec0e57",
+        "name": "resetSession",
+        "args": "address",
+        "mut": "nonpayable"
+      },
+      {
+        "sel": "0xb6d5f08f",
+        "name": null,
+        "args": "address",
+        "mut": "view"
+      },
+      {
+        "sel": "0xd3c907a6",
+        "name": null,
+        "args": "address",
+        "mut": "nonpayable"
+      },
+      {
+        "sel": "0xe66508aa",
+        "name": null,
+        "args": "uint256",
+        "mut": "view"
+      },
+      {
+        "sel": "0xeaa5999a",
+        "name": "getSession",
+        "args": "address,address",
+        "mut": "view"
+      },
+      {
+        "sel": "0xf2fde38b",
+        "name": "transferOwnership",
+        "args": "address",
+        "mut": "nonpayable"
+      },
+      {
+        "sel": "0xf41392a5",
+        "name": null,
+        "args": "",
+        "mut": "view"
+      }
+    ]
+  },
+  "PoolMathLib (delegatecall)": {
+    "addr": "0xa8d7fa8dc3f026f1214919c3edf439718eae3919",
+    "nfuncs": 3,
+    "funcs": [
+      {
+        "sel": "0x1ebe5ba8",
+        "name": null,
+        "args": "uint256,uint256[],address,uint256,uint256,bool",
+        "mut": "payable"
+      },
+      {
+        "sel": "0x866de5f5",
+        "name": null,
+        "args": "address,uint256,address,uint256,address,uint256,address,uint256,address,uint256,uint256,uint256,address,address,address,uint256,uint256,uint256,uint256,uint256,uint256,uint256,uint256,address",
+        "mut": "payable"
+      },
+      {
+        "sel": "0x9b00081e",
+        "name": null,
+        "args": "uint256[],uint256,address,uint256,uint256,bool",
+        "mut": "payable"
+      }
+    ]
+  },
+  "PriceStoreLib (delegatecall)": {
+    "addr": "0x9d687bb79caa27c7dd72d23cc546c0038bec6247",
+    "nfuncs": 9,
+    "funcs": [
+      {
+        "sel": "0x1673ce4a",
+        "name": null,
+        "args": "address,uint8,uint256,uint256,uint256,uint256,address,uint8,uint256,uint256,uint256,uint256,uint256,uint256,bool,uint256,uint256,uint256,uint256,uint256,(address,uint256)[],address,address,address,address,bool",
+        "mut": "payable"
+      },
+      {
+        "sel": "0x3407423e",
+        "name": null,
+        "args": "",
+        "mut": "payable"
+      },
+      {
+        "sel": "0x3d8922bc",
+        "name": "MAX_SWAP_FEE_WAD",
+        "args": "",
+        "mut": "payable"
+      },
+      {
+        "sel": "0x574a6c22",
+        "name": null,
+        "args": "",
+        "mut": "payable"
+      },
+      {
+        "sel": "0x5a0cbac1",
+        "name": null,
+        "args": "address,uint8,uint256,uint256,uint256,uint256,address,uint8,uint256,uint256,uint256,uint256,(address,bool)[]",
+        "mut": "payable"
+      },
+      {
+        "sel": "0x6a146024",
+        "name": "WAD",
+        "args": "",
+        "mut": "payable"
+      },
+      {
+        "sel": "0x6c71994f",
+        "name": null,
+        "args": "address,uint8,uint256,uint256,uint256,uint256,address,uint8,uint256,uint256,uint256,uint256,uint256,uint256,bool,uint256,uint256,uint256,uint256,uint256,(address,uint256)[],address,address,address,address,bool",
+        "mut": "payable"
+      },
+      {
+        "sel": "0x719d393a",
+        "name": null,
+        "args": "address,uint8,uint256,uint256,uint256,uint256,address,uint8,uint256,uint256,uint256,uint256,address,uint8,uint256,uint256,uint256,uint256,address,uint8,uint256,uint256,uint256,uint256,uint256,uint256,bool,uint256,uint256,uint256,uint256,(address,bool)[],uint256,address",
+        "mut": "payable"
+      },
+      {
+        "sel": "0x94ec8155",
+        "name": null,
+        "args": "",
+        "mut": "payable"
+      }
+    ]
+  },
+  "LPStaking": {
+    "addr": "0x5C6fBb8551E632dFA07DF3FcD98d1f3AA4F11252",
+    "nfuncs": 38,
+    "funcs": [
+      {
+        "sel": "0x01ffc9a7",
+        "name": "supportsInterface",
+        "args": "bytes4",
+        "mut": "view"
+      },
+      {
+        "sel": "0x0230ed15",
+        "name": "whitelistRewardToken",
+        "args": "address",
+        "mut": "nonpayable"
+      },
+      {
+        "sel": "0x16934fc4",
+        "name": "stakes",
+        "args": "address",
+        "mut": "view"
+      },
+      {
+        "sel": "0x16f0115b",
+        "name": "pool",
+        "args": "",
+        "mut": "view"
+      },
+      {
+        "sel": "0x218614a5",
+        "name": null,
+        "args": "uint256",
+        "mut": "view"
+      },
+      {
+        "sel": "0x248a9ca3",
+        "name": "getRoleAdmin",
+        "args": "uint256",
+        "mut": "view"
+      },
+      {
+        "sel": "0x2e17de78",
+        "name": "unstake",
+        "args": "uint256",
+        "mut": "nonpayable"
+      },
+      {
+        "sel": "0x2ee40908",
+        "name": "stakeFor",
+        "args": "address,uint256",
+        "mut": "nonpayable"
+      },
+      {
+        "sel": "0x2f2ff15d",
+        "name": "grantRole",
+        "args": "uint256,address",
+        "mut": "nonpayable"
+      },
+      {
+        "sel": "0x32e4bb0a",
+        "name": "REWARD_DISTRIBUTOR_ROLE",
+        "args": "",
+        "mut": "view"
+      },
+      {
+        "sel": "0x36568abe",
+        "name": "renounceRole",
+        "args": "uint256,address",
+        "mut": "nonpayable"
+      },
+      {
+        "sel": "0x3d509c97",
+        "name": "removeRewardToken",
+        "args": "address",
+        "mut": "nonpayable"
+      },
+      {
+        "sel": "0x400d18c5",
+        "name": null,
+        "args": "address,uint256,uint256[]",
+        "mut": "nonpayable"
+      },
+      {
+        "sel": "0x416a441a",
+        "name": "getEligibleBalance",
+        "args": "address",
+        "mut": "view"
+      },
+      {
+        "sel": "0x5225f987",
+        "name": "whitelistedRewardTokens",
+        "args": "address",
+        "mut": "view"
+      },
+      {
+        "sel": "0x640fbc42",
+        "name": null,
+        "args": "address",
+        "mut": "view"
+      },
+      {
+        "sel": "0x664a6ff3",
+        "name": "totalDistributedByToken",
+        "args": "address",
+        "mut": "view"
+      },
+      {
+        "sel": "0x75b238fc",
+        "name": "ADMIN_ROLE",
+        "args": "",
+        "mut": "view"
+      },
+      {
+        "sel": "0x7a27db57",
+        "name": "getPendingRewards",
+        "args": "address,address",
+        "mut": "view"
+      },
+      {
+        "sel": "0x7a766460",
+        "name": "getStake",
+        "args": "address",
+        "mut": "view"
+      },
+      {
+        "sel": "0x80e59f8d",
+        "name": null,
+        "args": "address,bool",
+        "mut": "nonpayable"
+      },
+      {
+        "sel": "0x817b1cd2",
+        "name": "totalStaked",
+        "args": "",
+        "mut": "view"
+      },
+      {
+        "sel": "0x8dcb4061",
+        "name": "stakeAll",
+        "args": "",
+        "mut": "nonpayable"
+      },
+      {
+        "sel": "0x91d14854",
+        "name": "hasRole",
+        "args": "uint256,address",
+        "mut": "view"
+      },
+      {
+        "sel": "0xa217fddf",
+        "name": "DEFAULT_ADMIN_ROLE",
+        "args": "",
+        "mut": "view"
+      },
+      {
+        "sel": "0xa694fc3a",
+        "name": "stake",
+        "args": "uint256",
+        "mut": "nonpayable"
+      },
+      {
+        "sel": "0xa8031a1d",
+        "name": "distributeRewards",
+        "args": "address,uint256",
+        "mut": "nonpayable"
+      },
+      {
+        "sel": "0xb2118a8d",
+        "name": "rescueERC20",
+        "args": "address,address,uint256",
+        "mut": "nonpayable"
+      },
+      {
+        "sel": "0xb32b53ab",
+        "name": null,
+        "args": "address",
+        "mut": "view"
+      },
+      {
+        "sel": "0xbfc36066",
+        "name": null,
+        "args": "",
+        "mut": "view"
+      },
+      {
+        "sel": "0xc0d78655",
+        "name": "setRouter",
+        "args": "address",
+        "mut": "nonpayable"
+      },
+      {
+        "sel": "0xd547741f",
+        "name": "revokeRole",
+        "args": "uint256,address",
+        "mut": "nonpayable"
+      },
+      {
+        "sel": "0xd7b50d24",
+        "name": null,
+        "args": "address,address",
+        "mut": "view"
+      },
+      {
+        "sel": "0xdb2e21bc",
+        "name": "emergencyWithdraw",
+        "args": "",
+        "mut": "nonpayable"
+      },
+      {
+        "sel": "0xe7cf69b5",
+        "name": null,
+        "args": "address",
+        "mut": "view"
+      },
+      {
+        "sel": "0xf1ae9a0e",
+        "name": "getTotalEligible",
+        "args": "",
+        "mut": "view"
+      },
+      {
+        "sel": "0xf1e42ccd",
+        "name": "claimRewards",
+        "args": "address,address",
+        "mut": "nonpayable"
+      },
+      {
+        "sel": "0xf887ea40",
+        "name": "router",
+        "args": "",
+        "mut": "view"
+      }
+    ]
+  },
+  "QuoterHelper": {
+    "addr": "0xD4b5DD638d09aB7b6Eb4Ec3490F02A96d0DD4100",
+    "nfuncs": 11,
+    "funcs": [
+      {
+        "sel": "0x06bfa938",
+        "name": "getPoolInfo",
+        "args": "address",
+        "mut": "view"
+      },
+      {
+        "sel": "0x2ead0386",
+        "name": null,
+        "args": "address,address,address,uint256,(uint256,uint256)[]",
+        "mut": "view"
+      },
+      {
+        "sel": "0x50d5912b",
+        "name": null,
+        "args": "address,address",
+        "mut": "view"
+      },
+      {
+        "sel": "0x5f555061",
+        "name": null,
+        "args": "address,(uint256,uint256)[]",
+        "mut": "view"
+      },
+      {
+        "sel": "0x6d6d9f31",
+        "name": null,
+        "args": "address,address,address,uint256,(uint256,uint256)[],bool",
+        "mut": "view"
+      },
+      {
+        "sel": "0x77dade11",
+        "name": null,
+        "args": "address,uint256[]",
+        "mut": "view"
+      },
+      {
+        "sel": "0x92ca4042",
+        "name": null,
+        "args": "address,address,address,(uint256,uint256)[]",
+        "mut": "view"
+      },
+      {
+        "sel": "0xbb53ca64",
+        "name": null,
+        "args": "address,address,uint256,(uint256,uint256)[]",
+        "mut": "view"
+      },
+      {
+        "sel": "0xdf068c77",
+        "name": null,
+        "args": "address,address,address,uint256,(uint256,uint256)[],bool",
+        "mut": "view"
+      },
+      {
+        "sel": "0xec5c5867",
+        "name": null,
+        "args": "address,uint256",
+        "mut": "view"
+      },
+      {
+        "sel": "0xfcff4547",
+        "name": null,
+        "args": "address,address,address,(uint256,uint256)[]",
+        "mut": "view"
+      }
+    ]
+  }
+}
