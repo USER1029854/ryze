@@ -4,7 +4,7 @@ import json, time, sys, urllib.parse
 import requests
 
 BASE_RPC = "https://mainnet.base.org"
-BASE_RPC_FALLBACKS = ["https://base.llamarpc.com", "https://base-rpc.publicnode.com", "https://1rpc.io/base"]
+BASE_RPC_FALLBACKS = ["https://base-rpc.publicnode.com"]
 ETHERSCAN = "https://api.etherscan.io/v2/api"
 ES_KEY = "R6PYYNEX4CNFAXX4YX3K8W4NXSBGGG4QGJ"
 BLOCKSCOUT = "https://base.blockscout.com/api"
